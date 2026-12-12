@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>씨제로티 고객문의</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#3A7522}
+input,textarea,select{font:inherit}
+.t{border-collapse:separate;border-spacing:0;width:100%;font-size:15px}
+.t th,.t td{border-bottom:1px solid #E1E1E1;padding:15px 16px;text-align:left;vertical-align:top}
+.t thead th{border-bottom:2px solid #111111;font-weight:700;background:#FFFFFF}
+.t tbody th{font-weight:500}
+.t tfoot th,.t tfoot td{border-top:2px solid #111111;border-bottom:none;font-weight:700}
+
+</style>
+</helmet>
+<div style="font-family: 'Noto Sans KR', sans-serif; color: #222222; background: #FFFFFF; min-width: 0">
+
+<dc-import name="Header" active="contact" hint-size="100%,117px"></dc-import>
+
+<section style="position: relative; background: #2B5F1B; overflow: hidden; color: #FFFFFF">
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; right: -120px; top: 50%; transform: translateY(-50%); width: 620px; height: 620px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle><circle cx="200" cy="200" r="188" fill="none" stroke="#447F30" stroke-width="0.8" stroke-dasharray="2 6"></circle><path d="M300 102 A140 140 0 0 1 338 210" fill="none" stroke="#62B33D" stroke-width="4" stroke-linecap="round"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; left: -160px; top: -160px; width: 440px; height: 440px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle></svg>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 84px 32px 72px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<h1 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 56px; letter-spacing: 1px">CONTACT US</h1>
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 1.5px; color: #DCEFD0">LET&#39;S SOLVE IT TOGETHER</p>
+</div>
+<div style="position: relative; background: rgba(0, 0, 0, 0.28); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div style="border-right: 1px solid rgba(255,255,255,0.18)"><button type="button" onClick="{{ t1 }}" aria-expanded="{{ m1 }}" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">고객문의<span aria-hidden="true">{{c1}}</span></button></div>
+<div><button type="button" onClick="{{ t2 }}" aria-expanded="{{ m2 }}" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">문의하기<span aria-hidden="true">{{c2}}</span></button></div>
+</div>
+<sc-if value="{{ m1 }}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(0, 0, 0, 0.45)">
+<nav aria-label="전체 메뉴" style="padding: 8px 0; border-right: 1px solid rgba(255,255,255,0.18)"><a href="Company.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">회사소개</a><a href="Products.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">제품소개</a><a href="Production.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">생산 · 품질</a><a href="Technology.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">기술 · R&amp;D</a><a href="Sustainability.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">지속가능경영</a><a href="Contact.dc.html" style="color: #62B33D; font-weight: 700; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">고객문의</a></nav>
+<div></div>
+</div>
+</sc-if>
+<sc-if value="{{ m2 }}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(0, 0, 0, 0.45)">
+<div style="border-right: 1px solid rgba(255,255,255,0.18)"></div>
+<nav aria-label="이 페이지 메뉴" style="padding: 8px 0"><a href="#info" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">연락처</a><a href="#needs" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">이런 과제가 있다면</a><a href="#form" style="color: #62B33D; font-weight: 700; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">문의하기</a><a href="#location" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">오시는 길</a></nav>
+</div>
+</sc-if>
+</section>
+
+<section style="background: #FFFFFF">
+<div style="max-width: 1100px; margin: 0 auto; padding: 96px 32px 64px; display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center">
+<h2 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 300; font-size: 40px">Contact</h2>
+<p style="margin: 0; font-weight: 700; font-size: 28px; line-height: 1.6; letter-spacing: -0.5px">붙이기 어려운 곳,<br>씨제로티와 함께 풀겠습니다.</p>
+<span aria-hidden="true" style="width: 40px; height: 2px; background: #62B33D"></span>
+</div>
+</section>
+
+<section id="info" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="width: 34px; height: 34px" fill="none" stroke="#3A7522" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"></path></svg>
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 1px; color: #3A7522">TEL</span>
+<b style="font-size: 20px; line-height: 1.5; word-break: keep-all">010-5348-2925</b>
+<span style="font-size: 14px; color: #666666">평일 09:00 ~ 18:00</span>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="width: 34px; height: 34px" fill="none" stroke="#3A7522" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 1px; color: #3A7522">E-MAIL</span>
+<b style="font-size: 20px; line-height: 1.5; word-break: keep-all"><a href="mailto:kbhko@czerotech.com" style="color: #222222">kbhko@czerotech.com</a></b>
+<span style="font-size: 14px; color: #666666">자료 · 샘플 요청은 메일로 보내주셔도 됩니다</span>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="width: 34px; height: 34px" fill="none" stroke="#3A7522" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 1px; color: #3A7522">ADDRESS</span>
+<b style="font-size: 20px; line-height: 1.5; word-break: keep-all">충청남도 천안시 서북구 백석공단5길 6, 3층 F314호</b>
+<span style="font-size: 14px; color: #666666">백석스타비즈지식산업센터</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="needs" style="background: #141A14; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #62B33D">SOLUTIONS</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #FFFFFF">이런 과제가 있다면</h2>
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<a href="Products.dc.html" style="text-decoration: none; color: #FFFFFF; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); padding: 28px; display: flex; flex-direction: column; gap: 14px; min-width: 0">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; color: #62B33D">01</span>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">마이카 시트가 잘 붙지 않아 배터리 열전이 대응이 어렵다</p>
+<p style="margin: auto 0 0; font-size: 15px; font-weight: 700; color: #62B33D">→ 마이카 테이프 · 고전압 케이블</p>
+</a>
+<a href="Products.dc.html" style="text-decoration: none; color: #FFFFFF; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); padding: 28px; display: flex; flex-direction: column; gap: 14px; min-width: 0">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; color: #62B33D">02</span>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">땀 · 체온 변화에 버티고, 뗄 때 아프지 않은 테이프가 필요하다</p>
+<p style="margin: auto 0 0; font-size: 15px; font-weight: 700; color: #62B33D">→ 체온인지 반응형 스마트 스포츠테이프</p>
+</a>
+<a href="Technology.dc.html" style="text-decoration: none; color: #FFFFFF; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); padding: 28px; display: flex; flex-direction: column; gap: 14px; min-width: 0">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; color: #62B33D">03</span>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">점착 코팅 공정의 용제와 건조 에너지를 줄이고 싶다</p>
+<p style="margin: auto 0 0; font-size: 15px; font-weight: 700; color: #62B33D">→ 탄소저감 재활용 점착소재</p>
+</a>
+</div>
+</div>
+</section>
+
+<section id="form" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">INQUIRY</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">문의하기</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">용도, 피착재, 면재 · 이형재 조합, 필요한 물성을 알려주시면 시생산 샘플로 함께 검토합니다. 투자 · 협력 문의도 받습니다.</p>
+</div>
+<form style="background: #FFFFFF; padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500"><span>회사명<span style="color: #3A7522" aria-hidden="true"> *</span></span><input type="text" aria-required="true" style="height: 52px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFCFCF; padding: 0 14px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500"><span>담당자<span style="color: #3A7522" aria-hidden="true"> *</span></span><input type="text" aria-required="true" style="height: 52px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFCFCF; padding: 0 14px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500"><span>이메일<span style="color: #3A7522" aria-hidden="true"> *</span></span><input type="email" aria-required="true" style="height: 52px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFCFCF; padding: 0 14px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500"><span>연락처</span><input type="tel" style="height: 52px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFCFCF; padding: 0 14px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500"><span>문의 유형</span><select style="height: 52px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFCFCF; padding: 0 12px"><option>샘플 평가</option><option>제품 구매</option><option>공동 개발</option><option>투자 · 협력</option><option>기타</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500"><span>관심 제품</span><select style="height: 52px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFCFCF; padding: 0 12px"><option>탄소저감 · 리사이클 점착소재</option><option>마이카 테이프</option><option>스마트 스포츠테이프</option><option>스마트폰 · 전자용 테이프</option><option>자동차용 테이프</option><option>기타</option></select></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500"><span>문의 내용<span style="color: #3A7522" aria-hidden="true"> *</span></span><textarea rows="7" aria-required="true" placeholder="용도, 피착재, 필요한 물성을 알려주세요" style="box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFCFCF; padding: 14px; resize: vertical"></textarea></label>
+<div style="grid-column: 1 / -1; background: #F6F7F6; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 1.7; color: #555555">
+<b style="font-size: 15px; color: #222222">개인정보 수집 · 이용 안내</b>
+<span>수집 항목: 회사명, 담당자 성명, 이메일, 연락처, 문의 내용 · 목적: 문의 응대 및 상담 · 보유 기간: 문의 처리 완료 후 1년</span>
+<span>동의하지 않을 수 있으며, 동의하지 않으면 문의를 접수할 수 없습니다. 자세한 내용은 <a href="Privacy.dc.html" style="color: #3A7522; font-weight: 700">개인정보처리방침</a>을 확인해 주세요.</span>
+<label style="display: flex; align-items: center; gap: 10px; font-weight: 700; color: #222222; cursor: pointer"><input type="checkbox" aria-required="true" style="width: 20px; height: 20px; accent-color: #3A7522">개인정보 수집 · 이용에 동의합니다</label>
+</div>
+<button type="button" style="grid-column: 1 / -1; justify-self: center; height: 56px; padding: 0 56px; background: #62B33D; color: #111111; border: none; border-radius: 28px; font-weight: 700; font-size: 17px; cursor: pointer">문의 보내기</button>
+</form>
+</div>
+</section>
+
+<section id="location" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">LOCATION</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">오시는 길</h2>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 520px; min-width: 0; background: #2B5F1B; color: #FFFFFF; padding: 40px; display: flex; flex-direction: column; gap: 18px">
+<img src="/_blob/3378ad5d730e58a89037b20369419595" alt="" style="width: 56px; height: 56px; object-fit: contain">
+<p style="margin: 0; font-weight: 700; font-size: 22px; line-height: 1.5">충청남도 천안시 서북구 백석공단5길 6,<br>3층 F314호 (백석동, 백석스타비즈지식산업센터)</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
+<a href="https://map.naver.com/p/search/%EB%B0%B1%EC%84%9D%EC%8A%A4%ED%83%80%EB%B9%84%EC%A6%88%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0" style="background: #62B33D; color: #111111; text-decoration: none; padding: 12px 22px; border-radius: 24px; font-weight: 700; font-size: 15px">네이버 지도</a>
+<a href="https://map.kakao.com/?q=%EB%B0%B1%EC%84%9D%EC%8A%A4%ED%83%80%EB%B9%84%EC%A6%88%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0" style="border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 11px 22px; border-radius: 24px; font-weight: 700; font-size: 15px">카카오맵</a>
+</div>
+</div>
+<img src="/_blob/0445c2bc3da3d1ccf2e92c826b2499c7" alt="백석스타비즈지식산업센터 건물" style="flex: 1 1 420px; min-width: 0; height: 320px; object-fit: cover; display: block">
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3900}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const m1 = !!s.m1, m2 = !!s.m2;
+return { m1, m2, c1: m1 ? '⌃' : '⌄', c2: m2 ? '⌃' : '⌄', t1: () => this.setState({ m1: !m1, m2: false }), t2: () => this.setState({ m2: !m2, m1: false }) };
+}
+}
+</script>
+</body>
+</html>

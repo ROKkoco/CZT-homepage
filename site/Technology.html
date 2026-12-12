@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>씨제로티 기술 · R&amp;D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#3A7522}
+input,textarea,select{font:inherit}
+.t{border-collapse:separate;border-spacing:0;width:100%;font-size:15px}
+.t th,.t td{border-bottom:1px solid #E1E1E1;padding:15px 16px;text-align:left;vertical-align:top}
+.t thead th{border-bottom:2px solid #111111;font-weight:700;background:#FFFFFF}
+.t tbody th{font-weight:500}
+.t tfoot th,.t tfoot td{border-top:2px solid #111111;border-bottom:none;font-weight:700}
+
+</style>
+
+<div style="font-family: 'Noto Sans KR', sans-serif; color: #222222; background: #FFFFFF; min-width: 0">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E1E1E1; font-family: 'Noto Sans KR', sans-serif; color: #222222">
+<div style="background: #F6F7F6; border-bottom: 1px solid #ECECEC">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 40px; height: 34px; display: flex; align-items: center; justify-content: flex-end; gap: 10px; font-family: 'Montserrat', 'Noto Sans SC', 'Noto Sans JP', sans-serif; font-weight: 500; font-size: 12px">
+<a href="https://gwp.ktbizoffice.com/EKPHome/Login?compid=czerotech" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 5px; text-decoration: none; color: #222222; font-family: 'Noto Sans KR', sans-serif; font-weight: 700"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 13px; height: 13px" fill="none" stroke="#3A7522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>그룹웨어</a><span aria-hidden="true" style="width: 1px; height: 12px; background: #CCCCCC; margin: 0 8px"></span><a href="index.html" style="text-decoration: none; color: #3A7522">KOR</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_EN.html" style="text-decoration: none; color: #666666">ENG</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_CN.html" style="text-decoration: none; color: #666666">中文</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_JP.html" style="text-decoration: none; color: #666666">日本語</a>
+</div>
+</div>
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 40px; min-height: 82px; display: flex; align-items: stretch; justify-content: space-between; gap: 0 28px">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #222222; padding: 14px 0; flex: none">
+<img src="assets/logo_color.png" alt="" style="width: 46px; height: 46px; object-fit: contain; flex: none">
+<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-weight: 700; font-size: 21px; letter-spacing: -0.5px">씨제로티</span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 10px; letter-spacing: 1.8px; color: #3A7522">CARBON ZERO TECHNOLOGY</span></span>
+</a>
+<nav aria-label="주요 메뉴" style="flex: 1; display: flex; flex-wrap: wrap; align-items: stretch; justify-content: flex-end; gap: 0 32px; font-size: 16px; font-weight: 500">
+
+<a href="Company.html" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: #222222; box-shadow: inset 0 -3px 0 transparent">회사소개</a>
+
+<a href="Products.html" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: #222222; box-shadow: inset 0 -3px 0 transparent">제품소개</a>
+
+<a href="Production.html" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: #222222; box-shadow: inset 0 -3px 0 transparent">생산 · 품질</a>
+
+<a href="Technology.html" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: #3A7522; box-shadow: inset 0 -3px 0 #62B33D">기술 · R&amp;D</a>
+
+<a href="Sustainability.html" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: #222222; box-shadow: inset 0 -3px 0 transparent">지속가능경영</a>
+
+<a href="Contact.html" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: #222222; box-shadow: inset 0 -3px 0 transparent">고객문의</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<nav aria-label="기술 바로가기" style="background: #FFFFFF; border-bottom: 1px solid #E1E1E1">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 44px; font-size: 16px; font-weight: 500">
+<a href="#core" style="color: #3A7522; text-decoration: none; padding: 22px 0; box-shadow: inset 0 -3px 0 #62B33D">핵심 기술</a>
+<a href="#carbon" style="color: #777777; text-decoration: none; padding: 22px 0">탄소저감</a>
+<a href="#mica" style="color: #777777; text-decoration: none; padding: 22px 0">마이카 점착</a>
+<a href="#sport" style="color: #777777; text-decoration: none; padding: 22px 0">체온감응 점착</a>
+<a href="#recycle" style="color: #777777; text-decoration: none; padding: 22px 0">리사이클</a>
+<a href="#pipeline" style="color: #777777; text-decoration: none; padding: 22px 0">개발 현황</a>
+</div>
+</nav>
+
+<section style="position: relative; background: #2B5F1B; overflow: hidden; color: #FFFFFF">
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; right: -120px; top: 50%; transform: translateY(-50%); width: 620px; height: 620px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle><circle cx="200" cy="200" r="188" fill="none" stroke="#447F30" stroke-width="0.8" stroke-dasharray="2 6"></circle><path d="M300 102 A140 140 0 0 1 338 210" fill="none" stroke="#62B33D" stroke-width="4" stroke-linecap="round"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; left: -160px; top: -160px; width: 440px; height: 440px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle></svg>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 84px 32px 72px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<h1 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 56px; letter-spacing: 1px">TECHNOLOGY</h1>
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 1.5px; color: #DCEFD0">MATERIAL × PROCESS INNOVATION</p>
+</div>
+<div style="position: relative; background: rgba(0, 0, 0, 0.28); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div style="border-right: 1px solid rgba(255,255,255,0.18)"><button type="button" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">기술 · R&amp;D<span aria-hidden="true"></span></button></div>
+<div><button type="button" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">핵심 기술<span aria-hidden="true"></span></button></div>
+</div>
+
+
+</section>
+
+<section style="background: #FFFFFF">
+<div style="max-width: 1100px; margin: 0 auto; padding: 96px 32px 64px; display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center">
+<h2 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 300; font-size: 40px">Core Technology</h2>
+<p style="margin: 0; font-weight: 700; font-size: 28px; line-height: 1.6; letter-spacing: -0.5px">소재(고분자 합성)와 공정(테이프 가공)을 함께 바꿔<br>탄소는 줄이고 성능은 지킵니다.</p>
+<span aria-hidden="true" style="width: 40px; height: 2px; background: #62B33D"></span>
+</div>
+</section>
+
+<section id="core" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">CORE TECHNOLOGY</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">설비가 아니라 소재와 공정을 바꿉니다</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">세 가지 기술은 따로 쓰이지 않습니다. 고농도 합성으로 용제를 줄이면 저온 건조가 가능해지고, 그 용제를 회수해 다시 쓰는 단계로 이어집니다.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 72px">
+<article style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0"><img src="assets/lab_pilot.jpg" alt="저탄소 중합을 실험실 규모에서 파일럿 규모로 키운 반응기 사진" style="display: block; width: 100%; height: 330px; object-fit: contain; background: #FFFFFF"></div>
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px; color: #3A7522">01 · REDUCE</p>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.4">고농도 고분자 합성</h3>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.7; color: #555555"><li>반응물을 한 번에 넣는 방식 대신 시간 차를 두고 순차 희석 투입</li><li>분자량과 점도를 따로 제어해 고농도에서도 코팅 가능한 점도 유지</li><li>Lab · Pilot 합성 검증 완료</li></ul>
+<p style="margin: 6px 0 0; display: inline-flex; align-self: flex-start; background: #EEF6E9; color: #3A7522; font-weight: 700; font-size: 15px; padding: 8px 14px">점착제 고형분 28% → 60%</p>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0"><img src="assets/r2r.jpg" alt="롤투롤 코팅 생산 라인" style="display: block; width: 100%; height: 330px; object-fit: cover; background: #FFFFFF"></div>
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px; color: #3A7522">02 · LOWER</p>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.4">저온 건조 시스템</h3>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.7; color: #555555"><li>증발시킬 용제가 줄어 같은 코팅 라인을 더 낮은 온도로 운전</li><li>설비 교체 없이 배합과 온도 설정만 변경</li><li>종이 기재 과건조가 줄어 컬 보정 공정도 함께 감소</li></ul>
+<p style="margin: 6px 0 0; display: inline-flex; align-self: flex-start; background: #EEF6E9; color: #3A7522; font-weight: 700; font-size: 15px; padding: 8px 14px">건조 연료(LNG) 100m당 20.84 → 9.52㎥</p>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0"><img src="assets/facility.jpg" alt="저탄소 점착제 생산 설비" style="display: block; width: 100%; height: 330px; object-fit: cover; background: #FFFFFF"></div>
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px; color: #3A7522">03 · LOOP BACK</p>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.4">재활용 용제 기반 고분자 합성</h3>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.7; color: #555555"><li>건조 중 증발한 용제를 회수 · 정제해 다시 합성에 투입</li><li>품질 영향이 작은 범용 그레이드부터 단계적으로 적용</li><li>특허 출원 10-2026-0151325 (2026.08)</li></ul>
+<p style="margin: 6px 0 0; display: inline-flex; align-self: flex-start; background: #EEF6E9; color: #3A7522; font-weight: 700; font-size: 15px; padding: 8px 14px">소각되던 용제 → 순환 자원</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="carbon" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">LOW-CARBON PROCESS</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">에너지는 건조로에서 나갑니다</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">점착 코팅 공정은 배합 → 코팅 → 열풍 건조 → 합지 → 권취 순서이고, 에너지 대부분을 건조로가 씁니다. 원인은 설비가 아니라 점착제 조성, 즉 용제의 양(65~80%)과 끓는점(톨루엔 110℃)입니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 520px; min-width: 0"><figure style="margin: 0; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><b style="font-size: 18px">건조로 5개 구간 온도</b><span style="display: flex; gap: 14px; font-size: 13px; color: #666666"><span><span aria-hidden="true" style="display: inline-block; width: 10px; height: 10px; background: #A8A8A8; margin-right: 5px"></span>현재</span><span><span aria-hidden="true" style="display: inline-block; width: 10px; height: 10px; background: #62B33D; margin-right: 5px"></span>개발 목표</span></span></figcaption>
+<div style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center">
+<span style="font-size: 14px; font-weight: 700">1구간</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 66.7%; background: #A8A8A8"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; color: #666666">100℃</span></div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 40.0%; background: #62B33D"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 700; color: #3A7522">60℃</span></div>
+</div>
+</div><div style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center">
+<span style="font-size: 14px; font-weight: 700">2구간</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 80.0%; background: #A8A8A8"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; color: #666666">120℃</span></div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 53.3%; background: #62B33D"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 700; color: #3A7522">80℃</span></div>
+</div>
+</div><div style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center">
+<span style="font-size: 14px; font-weight: 700">3구간</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 93.3%; background: #A8A8A8"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; color: #666666">140℃</span></div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 66.7%; background: #62B33D"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 700; color: #3A7522">100℃</span></div>
+</div>
+</div><div style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center">
+<span style="font-size: 14px; font-weight: 700">4구간</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 73.3%; background: #A8A8A8"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; color: #666666">110℃</span></div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 53.3%; background: #62B33D"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 700; color: #3A7522">80℃</span></div>
+</div>
+</div><div style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center">
+<span style="font-size: 14px; font-weight: 700">5구간</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 60.0%; background: #A8A8A8"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; color: #666666">90℃</span></div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="height: 16px; width: 40.0%; background: #62B33D"></span><span style="font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 700; color: #3A7522">60℃</span></div>
+</div>
+</div>
+<p style="margin: 4px 0 0; font-size: 14px; color: #555555">전 구간 <b style="color: #3A7522">30~40℃ 낮춤</b> · 140℃급 → 100℃급이면 히트펌프 · 폐열 같은 비화석 열원도 쓸 수 있습니다.</p>
+</figure></div>
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px"><b style="font-size: 18px">KTL이 산정한 제품 탄소배출량</b><span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 30px; color: #3A7522">−23.7%</span></div>
+<div style="overflow-x: auto"><table class="t"><thead><tr><th scope="col">단계</th><th scope="col">기존 제품</th><th scope="col">CZT-1000</th><th scope="col">저감률</th></tr></thead><tbody><tr><th scope="row">제조 전 <span style="font-size: 13px; color: #888888">원료 · 수송</span></th><td>81.52</td><td>77.20</td><td>5.3%</td></tr><tr><th scope="row">제조 <span style="font-size: 13px; color: #888888">전기 · LNG</span></th><td>70.71</td><td>36.92</td><td><b style="color: #3A7522">47.8%</b></td></tr><tr><th scope="row">폐기 <span style="font-size: 13px; color: #888888">공정 폐기물</span></th><td>9.19</td><td>9.04</td><td>1.6%</td></tr></tbody><tfoot><tr><th scope="row">합계</th><td>161.42</td><td>123.16</td><td>23.7%</td></tr></tfoot></table></div>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #888888">단위 kg CO₂eq / 100m (폭 1.08m). 한국산업기술시험원 시험성적서 26-077261-01-1 (2026.11.26). KS I ISO 14067 준용, Cradle-to-Gate. 시험생산 기준이며 연속 양산 시 달라질 수 있습니다.</p>
+</div>
+</div>
+<h3 style="margin: 24px 0 0; font-size: 24px">용제를 없애지 않고, 양과 끓는점을 함께 낮춥니다</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0"><b style="font-size: 17px">핫멜트 · UV 경화</b><p style="margin: 0; font-size: 14px; line-height: 1.65; color: #555555">용제 없이 100% 고형분 수지 사용</p><p style="margin: 0; font-size: 13px; line-height: 1.6; color: #888888">고온 용융 유지에 별도 열에너지 · 용도 제한</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0"><b style="font-size: 17px">무용제 에멀션</b><p style="margin: 0; font-size: 14px; line-height: 1.65; color: #555555">물을 매체로 써서 용제 배제</p><p style="margin: 0; font-size: 13px; line-height: 1.6; color: #888888">물의 증발잠열이 커 건조 에너지 부담 · 종이 기재 컬</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0"><b style="font-size: 17px">수성 아크릴</b><p style="margin: 0; font-size: 14px; line-height: 1.65; color: #555555">수성 분산액으로 전환</p><p style="margin: 0; font-size: 13px; line-height: 1.6; color: #888888">내수 · 내한 · 강접 물성 한계 · 조습 공정 추가</p></div>
+<div style="background: #62B33D; border: 1px solid transparent; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0"><b style="font-size: 17px">씨제로티 방식</b><p style="margin: 0; font-size: 14px; line-height: 1.65; color: #1D3A12">용제형 아크릴의 점착력 · 내열 · 가공성은 그대로, 용제의 양과 끓는점만 낮춤</p><p style="margin: 0; font-size: 13px; line-height: 1.6; color: #1D3A12">수성 전환이 어려운 용도에도 기존 라인 그대로 적용</p></div>
+</div>
+<div style="background: #FFFFFF; padding: 8px 24px">
+<div style="overflow-x: auto"><table class="t"><caption style="text-align: left; padding-bottom: 12px; font-weight: 700; font-size: 17px">라벨 · 스티커 원단 개발 목표 (충남 지역에너지 문제해결 프로젝트)</caption><thead><tr><th scope="col">구분</th><th scope="col">현재</th><th scope="col">개발 목표</th></tr></thead><tbody><tr><th scope="row">배합 구조</th><td>아크릴 폴리머 25~30 / 용제 70</td><td>아크릴 폴리머 60 / 용제 40</td></tr><tr><th scope="row">휘발분</th><td>65~80%</td><td>40%</td></tr><tr><th scope="row">주 휘발물질</th><td>톨루엔 (110℃) · 에틸아세테이트 (78℃)</td><td>아세톤 (56℃) · 알코올 (64~76℃) · 에틸아세테이트 (78℃)</td></tr><tr><th scope="row">건조로 온도</th><td>100 / 120 / 140 / 110 / 90℃</td><td>60 / 80 / 100 / 80 / 60℃</td></tr><tr><th scope="row">라인 속도</th><td>10~18</td><td>25~35</td></tr></tbody></table></div>
+</div>
+<div style="background: #FFFFFF; padding: 8px 24px">
+<div style="overflow-x: auto"><table class="t"><caption style="text-align: left; padding-bottom: 12px; font-weight: 700; font-size: 17px">정량 목표 — 에너지는 줄이고 점착 물성은 현행 등급 이상</caption><thead><tr><th scope="col">항목</th><th scope="col">목표</th><th scope="col">검증 방법</th></tr></thead><tbody><tr><th scope="row">점착제 고형분 (NVM)</th><td>55% 이상</td><td>건조감량법 (KS M ISO 3251)</td></tr><tr><th scope="row">배합 내 휘발분</th><td>45% 이하</td><td>배합 산출 · 실측 대조</td></tr><tr><th scope="row">탄소 감축량</th><td>20 ± 5%</td><td>ISO 14067</td></tr><tr><th scope="row">건조로 연료 절감률</th><td>40% 이상</td><td>건조로 연료 유량계 실측</td></tr><tr><th scope="row">점착력 (SUS, 24hr)</th><td>800 gf/25mm 이상</td><td>KS A 1107</td></tr><tr><th scope="row">유지력 (상온, 500g)</th><td>24 hr 이상</td><td>KS A 1108</td></tr></tbody></table></div>
+</div>
+</div>
+</section>
+
+<section id="mica" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">MICA ADHESION</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">완성차 요구치의 3배가 넘는 점착력</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">전기차 열폭주 지연 요구가 길어지면서, 배터리팩 단열 마이카 시트는 주행 진동 속에서도 제자리에 붙어 있어야 합니다. 마이카는 표면이 거칠어 붙이기 어려운 소재입니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+<figure style="flex: 1 1 600px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 16px">
+<figcaption style="font-weight: 700; font-size: 18px">마이카 시트 180° 박리 점착력 (g/inch)</figcaption>
+<div style="display: grid; grid-template-columns: 190px 1fr; gap: 16px; align-items: center">
+<div style="display: flex; flex-direction: column"><span style="font-size: 15px; font-weight: 700">기존 완성차 요구</span><span style="font-size: 12px; color: #888888"></span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="height: 26px; width: 15.4%; background: #CFCFCF"></span><b style="font-family: 'Montserrat', sans-serif; font-size: 16px; color: #333333; white-space: nowrap">200</b></div>
+</div>
+<div style="display: grid; grid-template-columns: 190px 1fr; gap: 16px; align-items: center">
+<div style="display: flex; flex-direction: column"><span style="font-size: 15px; font-weight: 700">변경 완성차 요구</span><span style="font-size: 12px; color: #888888">MS711-12 TYPE A1</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="height: 26px; width: 26.9%; background: #A8A8A8"></span><b style="font-family: 'Montserrat', sans-serif; font-size: 16px; color: #333333; white-space: nowrap">350</b></div>
+</div>
+<div style="display: grid; grid-template-columns: 190px 1fr; gap: 16px; align-items: center">
+<div style="display: flex; flex-direction: column"><span style="font-size: 15px; font-weight: 700">당사 기존 제품</span><span style="font-size: 12px; color: #888888">자사 180° Peel Test</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="height: 26px; width: 46.2%; background: #9CCB85"></span><b style="font-family: 'Montserrat', sans-serif; font-size: 16px; color: #333333; white-space: nowrap">600</b></div>
+</div>
+<div style="display: grid; grid-template-columns: 190px 1fr; gap: 16px; align-items: center">
+<div style="display: flex; flex-direction: column"><span style="font-size: 15px; font-weight: 700">고점착 마이카 테이프</span><span style="font-size: 12px; color: #888888">공인시험 · 2026.11</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="height: 26px; width: 91.5%; background: #62B33D"></span><b style="font-family: 'Montserrat', sans-serif; font-size: 20px; color: #3A7522; white-space: nowrap">1,189</b></div>
+</div>
+<p style="margin: 6px 0 0; font-size: 15px; color: #555555">변경 요구치 350 g/inch 대비 <b style="color: #3A7522">약 3.4배</b>, 개발 목표 700 g/inch 대비 170%</p>
+</figure>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<b style="font-size: 18px">제품 구조 · CZT-200</b>
+<div style="display: flex; flex-direction: column; gap: 3px; border: 1px solid #E1E1E1; padding: 14px">
+<div style="height: 34px; background: #F1F1F1; color: #222222; display: flex; align-items: center; padding: 0 16px; font-size: 14px; font-weight: 500">이형지 (Release Liner)</div>
+<div style="height: 26px; background: #EEF6E9; color: #3A7522; display: flex; align-items: center; padding: 0 16px; font-size: 14px; font-weight: 500">점착제 (Acrylic PSA)</div>
+<div style="height: 46px; background: #C9A77C; color: #3A2A12; display: flex; align-items: center; padding: 0 16px; font-size: 14px; font-weight: 500">마이카 + 부직포 기재</div>
+<div style="height: 26px; background: #EEF6E9; color: #3A7522; display: flex; align-items: center; padding: 0 16px; font-size: 14px; font-weight: 500">점착제 (Acrylic PSA)</div>
+<div style="height: 34px; background: #F1F1F1; color: #222222; display: flex; align-items: center; padding: 0 16px; font-size: 14px; font-weight: 500">이형지 (Release Liner)</div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #555555">총 두께 150㎛ ±10% · 유효폭 1,060mm 이상 · 품번 CZT-200 / CZT-200A</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="assets/mica_coating.jpg" alt="롤투롤 라인에서 마이카 테이프를 코팅하는 모습" style="display: block; width: 100%; height: 230px; object-fit: cover; background: #FFFFFF"><figcaption style="font-size: 14px; color: #555555">롤투롤 코팅 공정</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="assets/mica_sheet.jpg" alt="마이카 테이프 시제품 원단" style="display: block; width: 100%; height: 230px; object-fit: cover; background: #FFFFFF"><figcaption style="font-size: 14px; color: #555555">시제품 원단</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="assets/mica_roll.jpg" alt="감아 놓은 마이카 테이프 완성 롤" style="display: block; width: 100%; height: 230px; object-fit: cover; background: #FFFFFF"><figcaption style="font-size: 14px; color: #555555">완성 롤</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="assets/mica_diecut.jpg" alt="규격별로 재단한 마이카 테이프 3종" style="display: block; width: 100%; height: 230px; object-fit: cover; background: #FFFFFF"><figcaption style="font-size: 14px; color: #555555">규격별 Die-cut 3종</figcaption></figure>
+</div>
+<div style="overflow-x: auto"><table class="t"><thead><tr><th scope="col">시험 항목</th><th scope="col">시험 조건</th><th scope="col">결과</th><th scope="col">목표</th></tr></thead><tbody><tr><th scope="row">점착력 (180° 박리)</th><td>MS711-12 · 300mm/min · 폭 25mm</td><td><b style="color: #3A7522">1,189 g/inch</b> (1.17 kgf/25mm)</td><td>700 g/inch 이상</td></tr><tr><th scope="row">두께</th><td>MS711-12</td><td>163㎛</td><td>150㎛ ±10%</td></tr><tr><th scope="row">내후성</th><td>85℃ × 72h</td><td>변형 없음</td><td>이상 없음</td></tr><tr><th scope="row">내열 유지력</th><td>150℃ × 1h</td><td>변형 없음</td><td>이상 없음</td></tr><tr><th scope="row">저온 특성 (Tg)</th><td>DSC · KS M ISO 11357-2</td><td>−60 ~ −55℃</td><td>−55℃ 이하</td></tr></tbody></table></div>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #888888">KOTITI 시험연구원 시험성적서 (2026.11.20 발행) · 유리전이온도는 단국대학교 산학협력단 시험 (2026.11.27 발행). −40℃ 환경에서도 점착층이 고무 상태를 유지합니다.</p>
+</div>
+</section>
+
+<section id="sport" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">BODY-TEMPERATURE ADHESION</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">체온에 반응하는 점착</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">강한 접착력과 피부 저자극은 서로 부딪히는 성능이었습니다. 유리전이온도(Tg)를 두 단계로 설계해 사용 중에는 단단히 붙고, 뗄 때는 부드럽게 떨어지도록 했습니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+<figure style="flex: 1 1 520px; min-width: 0; margin: 0; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<img src="assets/adh_graph.jpg" alt="시간과 온도에 따라 부착력이 강해졌다가 제거 시 약해지는 그래프" style="display: block; width: 100%; height: auto">
+<figcaption style="font-size: 14px; color: #666666">시간 · 온도에 따른 부착력 변화 (개념도)</figcaption>
+</figure>
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-bottom: 1px solid #E1E1E1"><b style="font-size: 17px">2중 Tg 체온 반응 점착</b><span style="font-size: 15px; line-height: 1.65; color: #555555">사용 중 체온에 반응해 접착력이 올라가고, 제거할 때는 부드럽게 떨어집니다.</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-bottom: 1px solid #E1E1E1"><b style="font-size: 17px">저취 고분자 합성</b><span style="font-size: 15px; line-height: 1.65; color: #555555">BPO 개시제를 적용해 스포츠테이프 특유의 악취를 줄였습니다.</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-bottom: 1px solid #E1E1E1"><b style="font-size: 17px">천연 로진 기반 소재</b><span style="font-size: 15px; line-height: 1.65; color: #555555">피부에 닿는 제품이라 천연 유래 점착 부여제를 씁니다.</span></div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; padding: 8px 24px">
+<div style="overflow-x: auto"><table class="t"><caption style="text-align: left; padding-bottom: 12px; font-weight: 700; font-size: 17px">창업진흥원 제품화 올인원팩 최종 실적 (2026.11)</caption><thead><tr><th scope="col">주요 사양</th><th scope="col">목표</th><th scope="col">최종 실적</th></tr></thead><tbody><tr><th scope="row">고분자 전환율</th><td>99% 이상</td><td><b style="color: #3A7522">99%</b></td></tr><tr><th scope="row">잔존 유기용제</th><td>100ppm 이하</td><td><b style="color: #3A7522">불검출</b></td></tr><tr><th scope="row">코팅 점도</th><td>2,000 ~ 4,000cps</td><td>3,200cps</td></tr><tr><th scope="row">고형분</th><td>37 ~ 43%</td><td>38%</td></tr><tr><th scope="row">시제품</th><td>1,000개 이상</td><td>1,200개</td></tr></tbody></table></div>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #888888">협력사 성능평가: 잔류물 양호 · 연속 타발성 우수 · 악취 없음 · 피부 부착성 · 탈착성 우수</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="assets/sport_line.jpg" alt="스포츠테이프 원단을 코팅하는 양산 공정" style="display: block; width: 100%; height: 230px; object-fit: cover; background: #FFFFFF"><figcaption style="font-size: 14px; color: #555555">최종 양산 공정</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="assets/sport_rolls.jpg" alt="포장을 마친 스포츠테이프 완제품" style="display: block; width: 100%; height: 230px; object-fit: cover; background: #FFFFFF"><figcaption style="font-size: 14px; color: #555555">완제품</figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+
+<section id="recycle" style="background: #141A14; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #62B33D">RECYCLE ROADMAP</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #FFFFFF">회수 용제는 검증을 거쳐<br>한 단계씩 넓힙니다</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #C9D6C4; max-width: 760px">회수 용제에는 수분 · 잔류 단량체 · 다른 용제가 섞일 수 있어 품질 영향이 작은 곳부터 씁니다. 각 단계는 관리 규격과 비교 시험을 통과해야 다음으로 넘어갑니다.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+<div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="width: 34px; height: 34px; border-radius: 50%; background: #62B33D; color: #111111; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-weight: 700">1</span><b style="font-size: 18px; color: #FFFFFF">설비 · 배관 세척</b><span style="font-size: 14px; line-height: 1.65; color: #C9D6C4">제품 접촉 전 신품 용제로 최종 헹굼</span></div>
+<div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="width: 34px; height: 34px; border-radius: 50%; background: #62B33D; color: #111111; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-weight: 700">2</span><b style="font-size: 18px; color: #FFFFFF">범용 그레이드 희석</b><span style="font-size: 14px; line-height: 1.65; color: #C9D6C4">중합 후 희석 단계 · 순도 · 수분 · 산가 기준 충족 시</span></div>
+<div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="width: 34px; height: 34px; border-radius: 50%; background: #62B33D; color: #111111; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-weight: 700">3</span><b style="font-size: 18px; color: #FFFFFF">관리 규격 · 비교 검증</b><span style="font-size: 14px; line-height: 1.65; color: #C9D6C4">GC 순도 · KF 수분 · 산가 · 색도 관리, 신품 대비 비교 중합</span></div>
+<div style="background: #62B33D; border: none; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="width: 34px; height: 34px; border-radius: 50%; background: #111111; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-weight: 700">4</span><b style="font-size: 18px; color: #111111">범용 그레이드 중합</b><span style="font-size: 14px; line-height: 1.65; color: #1D3A12">고객 승인 후 리사이클 테이프 양산 · GR 마크 인증</span></div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #9FAE9A">광학 · 전자 · 의료용 그레이드는 확대 대상에서 빼고 신품 용제만 씁니다.</p>
+</div>
+</section>
+
+<section id="pipeline" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">R&amp;D PIPELINE</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">다음 제품을 준비하고 있습니다</h2>
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+<div style="border: 1px solid #E1E1E1; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #111111; color: #FFFFFF">정부과제 수행 중</span></span><b style="font-size: 18px; line-height: 1.45">POSS 기반 고점착 Self-Curing 마이카 난연 테이프</b><span style="font-size: 15px; line-height: 1.65; color: #555555">중소기업기술정보진흥원 디딤돌 과제 · 2027.12까지</span></div>
+<div style="border: 1px solid #E1E1E1; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">출시 준비</span></span><b style="font-size: 18px; line-height: 1.45">체온인지 반응형 스마트 스포츠테이프</b><span style="font-size: 15px; line-height: 1.65; color: #555555">스포츠팀 · 재활병원 시범 적용 후 2027년 상반기 정식 출시 목표</span></div>
+<div style="border: 1px solid #E1E1E1; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></span><b style="font-size: 18px; line-height: 1.45">리사이클 테이프</b><span style="font-size: 15px; line-height: 1.65; color: #555555">회수 용제를 범용 그레이드 중합에 적용 · GR 마크 인증 추진</span></div>
+<div style="border: 1px solid #E1E1E1; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></span><b style="font-size: 18px; line-height: 1.45">마이카 고전압 케이블 소재</b><span style="font-size: 15px; line-height: 1.65; color: #555555">전기차 · 소방 · 방산용 · 중국 전기차 시장 진출 추진</span></div>
+<div style="border: 1px solid #E1E1E1; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #ECECEC; color: #444444">사양 협의</span></span><b style="font-size: 18px; line-height: 1.45">ESS 절연 · 방열 비대칭 양면 테이프</b><span style="font-size: 15px; line-height: 1.65; color: #555555">PP | PET 23㎛ | Al 구조 · 목표 PP면 점착력 1,500 gf/inch 이상</span></div>
+<div style="border: 1px solid #E1E1E1; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #ECECEC; color: #444444">산학 협력</span></span><b style="font-size: 18px; line-height: 1.45">에너지 절감형 라벨 · 스티커 원단</b><span style="font-size: 15px; line-height: 1.65; color: #555555">국립공주대학교와 건조로 열유동 해석 · 양산 표준 운전조건 확정</span></div>
+</div>
+</div>
+</section>
+
+<section style="background: #2B5F1B; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 760px">
+<h2 style="margin: 0; font-weight: 700; font-size: 30px; line-height: 1.4">우리 공정에도 적용할 수 있을까요?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #E3F2DA">피착재, 코팅 방식, 필요한 물성을 알려주시면 시생산 샘플로 함께 검토합니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="Contact.html" style="display: inline-block; background: #62B33D; color: #111111; text-decoration: none; padding: 15px 32px; border-radius: 30px; font-weight: 700; font-size: 16px">기술 문의</a><a href="Products.html" style="display: inline-block; border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 14px 32px; border-radius: 30px; font-weight: 700; font-size: 16px">제품 보기</a></div>
+</div>
+</section>
+
+<footer style="background: #1A1E1A; color: #B7BDB4; font-family: 'Noto Sans KR', sans-serif">
+<div style="max-width: 1440px; margin: 0 auto; padding: 44px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.7">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 700"><a href="Privacy.html" style="color: #FFFFFF; text-decoration: none">개인정보처리방침</a><a href="NoEmail.html" style="color: #FFFFFF; text-decoration: none">이메일무단수집거부</a><a href="Contact.html" style="color: #FFFFFF; text-decoration: none">고객문의</a><a href="https://gwp.ktbizoffice.com/EKPHome/Login?compid=czerotech" target="_blank" rel="noopener" style="color: #FFFFFF; text-decoration: none">그룹웨어</a></div>
+<div style="display: flex; flex-direction: column">
+<span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600">ADDRESS.</span> 충청남도 천안시 서북구 백석공단5길 6, 3층 F314호 (백석동, 백석스타비즈지식산업센터)</span>
+<span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600">TEL.</span> 010-5348-2925 <span aria-hidden="true" style="color: #5F665C">|</span> <span style="font-family: 'Montserrat', sans-serif; font-weight: 600">E-MAIL.</span> kbhko@czerotech.com <span aria-hidden="true" style="color: #5F665C">|</span> 사업자등록번호 811-88-03235</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 14px">
+<span style="display: flex; align-items: center; gap: 10px">
+<img src="assets/logo_white.png" alt="" style="width: 38px; height: 38px; object-fit: contain; flex: none">
+<span style="display: flex; flex-direction: column; line-height: 1.15; color: #FFFFFF"><span style="font-weight: 700; font-size: 18px">씨제로티</span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 10px; letter-spacing: 1.6px; color: #62B33D">CARBON ZERO TECHNOLOGY</span></span>
+</span>
+<span style="font-family: 'Montserrat', sans-serif; font-size: 12px; color: #90988C">COPYRIGHT ⓒ 2026 C-ZERO-T Co., Ltd. ALL RIGHTS RESERVED.</span>
+</div>
+</div>
+</footer>
+
+</div>
+
+
+</body>
+</html>

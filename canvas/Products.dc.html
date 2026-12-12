@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>씨제로티 제품소개</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#3A7522}
+input,textarea,select{font:inherit}
+.t{border-collapse:separate;border-spacing:0;width:100%;font-size:15px}
+.t th,.t td{border-bottom:1px solid #E1E1E1;padding:15px 16px;text-align:left;vertical-align:top}
+.t thead th{border-bottom:2px solid #111111;font-weight:700;background:#FFFFFF}
+.t tbody th{font-weight:500}
+.t tfoot th,.t tfoot td{border-top:2px solid #111111;border-bottom:none;font-weight:700}
+
+</style>
+</helmet>
+<div style="font-family: 'Noto Sans KR', sans-serif; color: #222222; background: #FFFFFF; min-width: 0">
+
+<dc-import name="Header" active="products" hint-size="100%,117px"></dc-import>
+
+<nav aria-label="제품 바로가기" style="background: #FFFFFF; border-bottom: 1px solid #E1E1E1">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 44px; font-size: 16px; font-weight: 500">
+<a href="#flagship" style="color: #3A7522; text-decoration: none; padding: 22px 0; box-shadow: inset 0 -3px 0 #62B33D">주력 제품</a>
+<a href="#lowcarbon" style="color: #777777; text-decoration: none; padding: 22px 0">저탄소 · 리사이클</a>
+<a href="#ev" style="color: #777777; text-decoration: none; padding: 22px 0">EV 배터리 · 자동차</a>
+<a href="#mobile" style="color: #777777; text-decoration: none; padding: 22px 0">스마트폰 · 전자</a>
+<a href="#life" style="color: #777777; text-decoration: none; padding: 22px 0">스포츠 · 생활</a>
+<a href="#status" style="color: #777777; text-decoration: none; padding: 22px 0">품목 현황</a>
+<a href="#sample" style="color: #777777; text-decoration: none; padding: 22px 0">샘플 평가</a>
+</div>
+</nav>
+
+<section style="position: relative; background: #2B5F1B; overflow: hidden; color: #FFFFFF">
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; right: -120px; top: 50%; transform: translateY(-50%); width: 620px; height: 620px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle><circle cx="200" cy="200" r="188" fill="none" stroke="#447F30" stroke-width="0.8" stroke-dasharray="2 6"></circle><path d="M300 102 A140 140 0 0 1 338 210" fill="none" stroke="#62B33D" stroke-width="4" stroke-linecap="round"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; left: -160px; top: -160px; width: 440px; height: 440px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle></svg>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 84px 32px 72px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<h1 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 56px; letter-spacing: 1px">PRODUCTS</h1>
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 1.5px; color: #DCEFD0">FUNCTIONAL TAPES &amp; FILMS FROM OUR OWN POLYMERS</p>
+</div>
+<div style="position: relative; background: rgba(0, 0, 0, 0.28); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div style="border-right: 1px solid rgba(255,255,255,0.18)"><button type="button" onClick="{{ t1 }}" aria-expanded="{{ m1 }}" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">제품소개<span aria-hidden="true">{{c1}}</span></button></div>
+<div><button type="button" onClick="{{ t2 }}" aria-expanded="{{ m2 }}" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">주력 제품<span aria-hidden="true">{{c2}}</span></button></div>
+</div>
+<sc-if value="{{ m1 }}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(0, 0, 0, 0.45)">
+<nav aria-label="전체 메뉴" style="padding: 8px 0; border-right: 1px solid rgba(255,255,255,0.18)"><a href="Company.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">회사소개</a><a href="Products.dc.html" style="color: #62B33D; font-weight: 700; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">제품소개</a><a href="Production.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">생산 · 품질</a><a href="Technology.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">기술 · R&amp;D</a><a href="Sustainability.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">지속가능경영</a><a href="Contact.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">고객문의</a></nav>
+<div></div>
+</div>
+</sc-if>
+<sc-if value="{{ m2 }}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(0, 0, 0, 0.45)">
+<div style="border-right: 1px solid rgba(255,255,255,0.18)"></div>
+<nav aria-label="이 페이지 메뉴" style="padding: 8px 0"><a href="#flagship" style="color: #62B33D; font-weight: 700; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">주력 제품</a><a href="#lowcarbon" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">저탄소 · 리사이클</a><a href="#ev" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">EV 배터리 · 자동차</a><a href="#mobile" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">스마트폰 · 전자</a><a href="#life" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">스포츠 · 생활</a><a href="#status" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">품목 현황</a><a href="#sample" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">샘플 평가</a></nav>
+</div>
+</sc-if>
+</section>
+
+<section style="background: #FFFFFF">
+<div style="max-width: 1100px; margin: 0 auto; padding: 96px 32px 64px; display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center">
+<h2 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 300; font-size: 40px">Our Products</h2>
+<p style="margin: 0; font-weight: 700; font-size: 28px; line-height: 1.6; letter-spacing: -0.5px">원천소재부터 직접 만들기 때문에<br>고객사 사양에 맞춰 배합부터 바꿉니다.</p>
+<span aria-hidden="true" style="width: 40px; height: 2px; background: #62B33D"></span>
+</div>
+</section>
+
+<section id="flagship" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">FLAGSHIP PRODUCTS</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">주력 제품 3종</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">씨제로티가 직접 합성한 점착 고분자로 만드는 대표 제품입니다. 각 제품은 특허로 보호하고 있습니다.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<article style="display: flex; flex-wrap: wrap; gap: 40px; background: #FFFFFF; border: 1px solid #E1E1E1; padding: 32px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<img src="/_blob/496192adf1776833f3815750266b82af" alt="코팅 라인에서 생산 중인 고점착 마이카 테이프" style="display: block; width: 100%; height: 360px; object-fit: cover; background: #FFFFFF">
+<div style="background: #F6F7F6; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+<b style="font-size: 15px; color: #3A7522">관련 특허</b>
+<ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #333333"><li>출원 10-2026-0046511 · 마이카 테이프용 점착제 조성물</li><li>출원 10-2026-0237045 · 마이카 테이프용 점착제 조성물 (고점착)</li></ul>
+</div>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">초도 공급 · 양산 준비</span></span>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.35">고점착 마이카 테이프 CZT-200</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.75; color: #555555">EV 배터리팩의 단열 마이카 시트를 주행 진동 속에서도 제자리에 붙여 두는 양면 테이프입니다. 표면이 거친 마이카에도 완성차 요구치의 3배가 넘게 붙습니다.</p>
+<dl style="margin: 4px 0 0; display: grid; grid-template-columns: 130px 1fr; border-top: 2px solid #111111; font-size: 15px"><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">구조</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">이형지 / 점착제 / 마이카 + 부직포 / 점착제 / 이형지</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">두께 · 폭</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">150㎛ ±10% · 유효폭 1,060mm 이상</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">점착력</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500"><b style="color: #3A7522">1,189 g/inch</b> (완성차 요구 350 g/inch)</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">내후 · 내열</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">85℃ × 72h, 150℃ × 1h 변형 없음</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">저온 특성</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">Tg −60 ~ −55℃</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">공급</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">국내 완성차 초도 12롤 (600대분) · 실차 검증</dd></dl>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">EV 배터리팩</span> <span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">하네스 · 전장</span> <span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">고전압 케이블</span></div>
+<p style="margin: 4px 0 0; font-size: 14px; color: #666666"><b style="color: #3A7522">생산</b> 자체 합성 점착제 + 협력 롤투롤 코팅 · 자체 출하 검사</p>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; gap: 40px; background: #FFFFFF; border: 1px solid #E1E1E1; padding: 32px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<img src="/_blob/b5c25c1c7d585535b4f8670a0cc004d4" alt="저탄소 라벨테이프 CZT-1000 롤" style="display: block; width: 100%; height: 360px; object-fit: cover; background: #FFFFFF">
+<div style="background: #F6F7F6; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+<b style="font-size: 15px; color: #3A7522">관련 특허</b>
+<ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #333333"><li>등록 10-2022-0033134 · 저탄소 배출 공정을 이용한 점착제의 제조방법</li><li>등록 특허 제10-2423152호 · 저탄소 배출 공정 점착제 (권리 이전 중)</li><li>출원 10-2026-0151325 · 재활용 용제 기반 탄소 저감 테이프 제조방법</li></ul>
+</div>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">KTL 탄소배출 −23.7%</span></span>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.35">저탄소 라벨테이프 CZT-1000</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.75; color: #555555">고형분을 두 배로 높인 점착제와 저온 건조로 만든 라벨테이프입니다. 같은 성능을 더 적은 에너지로 만들고, 다음 단계는 회수 용제를 다시 쓰는 리사이클 테이프입니다.</p>
+<dl style="margin: 4px 0 0; display: grid; grid-template-columns: 130px 1fr; border-top: 2px solid #111111; font-size: 15px"><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">구성</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">PET 필름 + 저탄소 점착제 + 이형지</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">탄소배출</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500"><b style="color: #3A7522">161.42 → 123.16</b> kg CO₂eq/100m (KTL)</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">제조 단계</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">배출량 47.8% 감소 · LNG 54% 절감</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">점착제 고형분</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">28% → 60%</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">건조 온도</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">같은 라인에서 약 30℃ 낮춤</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">다음 단계</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">리사이클 테이프 · GR 마크 추진</dd></dl>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">라벨 · 스티커</span> <span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">포장테이프</span> <span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">절연테이프</span></div>
+<p style="margin: 4px 0 0; font-size: 14px; color: #666666"><b style="color: #3A7522">생산</b> 자체 합성 점착제 + 협력 코팅 라인 시험생산</p>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 40px; background: #FFFFFF; border: 1px solid #E1E1E1; padding: 32px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<img src="/_blob/b741c10578ceea0dc24f8a718e7126c9" alt="포장을 마친 스마트 스포츠테이프 완제품" style="display: block; width: 100%; height: 360px; object-fit: cover; background: #FFFFFF">
+<div style="background: #F6F7F6; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+<b style="font-size: 15px; color: #3A7522">관련 특허</b>
+<ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #333333"><li>등록 특허 제10-2207590호 · 피부 무자극 점착제 조성물 및 점착시트</li><li>출원 10-2026-0189235 · 체온감응형 점착제 조성물 및 점착시트</li></ul>
+</div>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">'27 상반기 출시</span></span>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.35">체온인지 반응형 스마트 스포츠테이프</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.75; color: #555555">유리전이온도(Tg)를 두 단계로 설계해 체온에서는 단단히 붙고, 뗄 때는 부드럽게 떨어집니다. 스포츠테이프 특유의 냄새도 줄였습니다.</p>
+<dl style="margin: 4px 0 0; display: grid; grid-template-columns: 130px 1fr; border-top: 2px solid #111111; font-size: 15px"><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">점착 설계</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">2중 Tg 체온 반응 점착</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">저취</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">BPO 개시제 적용 · 천연 로진 기반</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">고분자 전환율</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500"><b style="color: #3A7522">99%</b> · 잔존 유기용제 불검출</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">코팅 물성</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">점도 3,200cps · 고형분 38%</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">시제품</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">1,200개 제작 · 협력사 성능평가 완료</dd><dt style="color: #666666; padding: 10px 0; border-bottom: 1px solid #E1E1E1">출시</dt><dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid #E1E1E1; font-weight: 500">2027년 상반기 목표</dd></dl>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">스포츠</span> <span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">재활</span> <span style="display: inline-block; padding: 7px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #D5D5D5; color: #333333; font-size: 14px">헬스케어</span></div>
+<p style="margin: 4px 0 0; font-size: 14px; color: #666666"><b style="color: #3A7522">생산</b> Pilot 100kg 합성 → 협력 양산 공정 코팅</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="lowcarbon" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">LOW-CARBON &amp; RECYCLE</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">저탄소 · 리사이클 점착소재</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">CZT-1000과 같은 공정으로 만드는 점착제와 원단입니다. 최종적으로 회수 용제를 다시 쓰는 리사이클 테이프로 갑니다.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<img src="/_blob/8ddb26acc2ab523788e22e735bfb8703" alt="저탄소 점착제를 계량하는 모습" style="display: block; width: 100%; height: 250px; object-fit: cover; background: #FFFFFF">
+<div style="padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.4">저탄소 점착제 CZT-T5</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">자체 합성한 아크릴 점착제입니다. 고형분을 높여 건조에 드는 에너지를 줄입니다.</p>
+<dl style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #E1E1E1; display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; font-size: 14px"><dt style="color: #666666">형태</dt><dd style="margin: 0; font-weight: 500">용제형 아크릴 점착제</dd><dt style="color: #666666">고형분</dt><dd style="margin: 0; font-weight: 500">최대 60%</dd><dt style="color: #666666">자료</dt><dd style="margin: 0; font-weight: 500">SDS 제공</dd></dl>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<img src="/_blob/d4e38c3b81d87b3e73c7aa2d76855e47" alt="라벨 원단 롤 그림" style="display: block; width: 100%; height: 250px; object-fit: cover; background: #FFFFFF">
+<div style="padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.4">탄소저감 라벨 · 스티커 원단</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">저비점 용제와 저온 건조로 바꾼 라벨 원단입니다. 충남 지역에너지 과제로 양산 운전조건을 만들고 있습니다.</p>
+<dl style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #E1E1E1; display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; font-size: 14px"><dt style="color: #666666">목표</dt><dd style="margin: 0; font-weight: 500">고형분 55%↑ · 휘발분 45%↓</dd><dt style="color: #666666">에너지</dt><dd style="margin: 0; font-weight: 500">건조로 연료 40% 이상 절감</dd><dt style="color: #666666">물성</dt><dd style="margin: 0; font-weight: 500">점착력 800 gf/25mm 이상</dd></dl>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<svg role="img" aria-label="회수 화살표가 감싼 테이프 롤 그림" viewBox="0 0 320 240" style="display: block; width: 100%; height: 250px; background: #EEF6E9">
+<defs><marker id="rca" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3A7522"></path></marker></defs>
+<circle cx="160" cy="120" r="92" fill="none" stroke="#62B33D" stroke-width="6" stroke-dasharray="120 24" marker-end="url(#rca)"></circle>
+<ellipse cx="160" cy="120" rx="58" ry="58" fill="#FFFFFF" stroke="#CFCFCF" stroke-width="2"></ellipse>
+<ellipse cx="160" cy="120" rx="24" ry="24" fill="#EEF6E9" stroke="#BDBDBD" stroke-width="2"></ellipse>
+<path d="M210 150 L282 178 L278 196 L204 168 z" fill="#FFFFFF" stroke="#CFCFCF" stroke-width="2"></path>
+<text x="160" y="226" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="13" font-weight="700" fill="#3A7522">RECYCLE TAPE</text>
+</svg>
+<div style="padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<span><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #111111; color: #FFFFFF">최종 목표</span></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.4">리사이클 테이프</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">건조 공정에서 회수한 용제를 정제해 다시 합성에 쓰는 테이프입니다. 범용 그레이드부터 적용합니다.</p>
+<dl style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #E1E1E1; display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; font-size: 14px"><dt style="color: #666666">특허</dt><dd style="margin: 0; font-weight: 500">출원 10-2026-0151325</dd><dt style="color: #666666">인증</dt><dd style="margin: 0; font-weight: 500">GR 마크 · 저탄소 인증 추진</dd><dt style="color: #666666">시장</dt><dd style="margin: 0; font-weight: 500">라벨 · 포장 · 절연테이프</dd></dl>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="ev" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">EV BATTERY &amp; AUTOMOTIVE</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">EV 배터리 · 자동차</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">배터리팩 단열 · 난연 소재와 인체에 무해한 BTX Free 자동차용 테이프를 만듭니다.</p>
+</div><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px"><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/496192adf1776833f3815750266b82af" alt="코팅 라인에서 생산 중인 마이카 테이프 롤" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span> <span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">공급 실적</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">Mica 양면테이프 50㎛ · 200㎛</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>국내 완성차 초도 12롤(600대분) 공급</li><li>실차 적용 · 주행 검증 완료</li><li>양산 목표 '26.09 · '26.12</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/d40e024973cc5a7fe5e8511374c58496" alt="마이카 기능성 테이프 원단" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">마이카 기능성 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>뛰어난 난연성 · 고점착성</li><li>배터리 단열소재 · 하네스 · 전장용</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/308eff73e7c9dfb2ee7371348c73d5ee" alt="난연 테이프 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">난연 Tape</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>절연 · 난연용 점착 테이프</li><li>양산 목표 '26.12</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/65f8ce3b8622629eab573e82fdd6a2d9" alt="유리섬유 테이프 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">유리섬유-I</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>유리섬유 기재 보강 테이프</li><li>양산 목표 '26.09</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/d871ccc8f545a65c6711fc8eca5130e7" alt="배터리용 프라이머 코팅 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">배터리용 난연소재 표면코팅제 (프라이머)</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>Die Cutting 작업성 · 내열 · 내화학 우수</li><li>다양한 기재에 뛰어난 부착력</li><li>양산 목표 '26.12</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/59ee824321fe16318ab681d3553ffb53" alt="배터리 방열 패드 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">Thermal Pad</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>배터리 · ESS 셀 · 모듈 방열</li><li>양산 목표 '27.02</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/2c2025cb72a26ab46181d582ddedbd87" alt="차광용 양면 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">차광용 양면 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>BTX Free · 수평 방향 차광성 우수</li><li>칙소성 우수 · 작업성 좋음</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/fa2ddbdae47ab121a97615e0ea4b4af8" alt="자동차 시트 부착 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">자동차 시트 부착 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>Green Tape (BTX Free) · 뛰어난 유연성</li><li>다양한 기재에 우수한 점착력</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/3c49d4f1b5d434e4550582a6e939b2c8" alt="브라켓 고정용 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">브라켓 고정용 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>Green Tape (BTX Free) · 뛰어난 유연성</li><li>고점착성 · 난연성 부여 가능</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/68a4038634e7dc3cf5500cbed7060cfc" alt="마이카 고전압 케이블 단면 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">마이카 고전압 케이블 소재</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>전기차 · 소방 · 방산용</li><li>중국 전기차 시장 진출 추진</li></ul>
+</div>
+</article></div>
+</div>
+</section>
+
+<section id="mobile" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">MOBILE &amp; ELECTRONICS</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">스마트폰 · 전자</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">휴대폰의 방수 · 방열 · 전자부품용 테이프와 디스플레이 · 반도체 코팅 소재입니다.</p>
+</div><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px"><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/51f95b6537d761081e63248811289f59" alt="방수 내충격 Foam 양면 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">방수 · 내충격 Foam 양면 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>Green Tape (Toluene Free)</li><li>고점착 · 방수 · 내진동 · 내충격</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/0fed320afa90aed6bc24fef0728e4622" alt="도전성 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">도전성 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>MD · TD 방향 전도성 (저항 0.5Ω 이하)</li><li>경시 변화에 따른 특성 저하 없음</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/31b59a4af564614a4be0e92b383aa47c" alt="난연 양면 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">난연 양면 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>Green Tape (BTX Free)</li><li>뛰어난 난연성 · 고점착성</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/505f5030d3e539bbccafcb47d14e5613" alt="Thermal PCM 패드" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">Thermal · PCM Pad</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>우수한 열전도성</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/b5e29d8d74a40a74a55fe4d5bc4a52c7" alt="초강접 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">초강접 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>부착 초기 재작업성과 강한 점착력</li><li>일정 시간 뒤 완전 고화</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/f080002974291ac18f0c2923df1c04b9" alt="방열 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">방열 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>MD · TD 방향 우수한 전도성</li><li>점착력 · 내열성 · Die Cutting 작업성</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/b1df5690e7dbc1d1bc5da22093343da7" alt="부직포 양면 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">부직포 양면 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>기재가 부직포인 양면 테이프</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/1c51140a1794218533607ff0cebdd5d4" alt="Foam 테이프용 점착제 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">Foam PSA 점착제</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>모바일 Foam 테이프용 점착제</li><li>자체 고분자 합성</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/1852fec995736e67548c74636140354d" alt="QD 필름 코팅 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #ECECEC; color: #444444">협의</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">QD 필름 코팅</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>디스플레이용 양자점 필름 코팅</li><li>Turnkey 양산 협의 · '26.11</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/308aacb47c7e29be20c348fbf1421ad9" alt="릴포장 커버테이프와 캐리어테이프 구조 그림" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">릴포장 커버테이프 코팅 (반도체)</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>우수한 내열 및 점착성</li><li>우수한 대전성</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><div role="img" aria-label="Removal 테이프 제품 이미지 준비 중" style="height: 190px; background: #F6F7F6; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px"><img src="/_blob/7ef08d863ff62e668b52e09c5d156b01" alt="" style="width: 44px; height: 44px; object-fit: contain; opacity: 0.5"><span style="font-size: 13px; color: #888888">이미지 준비 중</span></div></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">Removal 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>Silicone Removal Tape</li><li>Acrylic Removal Tape</li></ul>
+</div>
+</article></div>
+</div>
+</section>
+
+<section id="life" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">SPORTS · LIFE · PUBLIC</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">스포츠 · 생활 · 공공</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">피부에 닿는 테이프와 생활 · 공공 조달용 보호 테이프입니다.</p>
+</div><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px"><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/647b979ba448db1bb3a5d887bc111ce5" alt="무색 무취 양면 테이프" style="display: block; width: 100%; height: 190px; object-fit: contain; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">무색 · 무취 양면 테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>Green Tape (Toluene Free)</li><li>고점착성 · 두께 안정성</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><img src="/_blob/c0888e7ddd71e0b0eb7cfd48a4244b9a" alt="실리콘 보호테이프 그림" style="display: block; width: 100%; height: 190px; object-fit: cover; background: #FFFFFF"></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">실리콘 보호테이프</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>시트 보호용</li><li>Turnkey 양산 · 양산 목표 '26.09</li></ul>
+</div>
+</article><article style="background: #FFFFFF; border: 1px solid #E1E1E1; display: flex; flex-direction: column; min-width: 0">
+<div style="border-bottom: 1px solid #E1E1E1"><div role="img" aria-label="옥시펜 제품 이미지 준비 중" style="height: 190px; background: #F6F7F6; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px"><img src="/_blob/7ef08d863ff62e668b52e09c5d156b01" alt="" style="width: 44px; height: 44px; object-fit: contain; opacity: 0.5"><span style="font-size: 13px; color: #888888">이미지 준비 중</span></div></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px"><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></div>
+<h3 style="margin: 0; font-size: 18px; line-height: 1.45">옥시펜</h3>
+<ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.6; color: #555555"><li>고객사 사양 제품</li><li>양산 목표 '26.10</li></ul>
+</div>
+</article></div>
+</div>
+</section>
+
+<section id="status" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">BUSINESS STATUS</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">주요 품목 11종 중 6종이 승인 · 양산 준비 단계입니다</h2>
+
+</div><div style="overflow-x: auto"><table class="t"><thead><tr><th scope="col">No</th><th scope="col">품목</th><th scope="col">적용 분야</th><th scope="col">양산 목표</th><th scope="col">단계</th></tr></thead><tbody><tr><th scope="row">1</th><td>Mica 양면테이프 (50㎛)</td><td>자동차</td><td>'26.09</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></td></tr><tr><th scope="row">2</th><td>Mica 양면테이프 (200㎛)</td><td>자동차</td><td>'26.12</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></td></tr><tr><th scope="row">3</th><td>난연 Tape</td><td>자동차</td><td>'26.12</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></td></tr><tr><th scope="row">4</th><td>프라이머 가공</td><td>배터리</td><td>'26.12</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></td></tr><tr><th scope="row">5</th><td>Thermal Pad</td><td>배터리 · ESS</td><td>'27.02</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #3A7522; border: 1px solid #3A7522">개발</span></td></tr><tr><th scope="row">6</th><td>유리섬유-I</td><td>고객사 사양</td><td>'26.09</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></td></tr><tr><th scope="row">7</th><td>옥시펜</td><td>고객사 사양</td><td>'26.10</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></td></tr><tr><th scope="row">8</th><td>실리콘 보호테이프</td><td>시트 보호</td><td>'26.09</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #62B33D; color: #111111">양산 준비</span></td></tr><tr><th scope="row">9</th><td>QD 필름 코팅</td><td>전자</td><td>'26.11</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #ECECEC; color: #444444">협의</span></td></tr><tr><th scope="row">10</th><td>ESG 탄소저감 소재 부품</td><td>OPP · 라벨 · 절연</td><td>—</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #111111; color: #FFFFFF">신사업</span></td></tr><tr><th scope="row">11</th><td>체온감응 스마트테이프</td><td>스포츠 · 지압</td><td>'27 상반기</td><td><span style="display: inline-block; flex: none; white-space: nowrap; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; background: #111111; color: #FFFFFF">신사업</span></td></tr></tbody></table></div><p style="margin: 0; font-size: 13px; line-height: 1.7; color: #888888">2026.08.31 영업 현황 기준 (10 · 11번은 2026.11 현황 반영). 양산 목표 시점은 고객사 일정에 따라 바뀔 수 있습니다.</p>
+</div>
+</section>
+
+<section id="sample" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">SAMPLE</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">샘플 평가는 이렇게 진행합니다</h2>
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 30px; color: #62B33D">01</span><b style="font-size: 19px">상담</b><span style="font-size: 15px; line-height: 1.65; color: #555555">용도, 피착재, 면재 · 이형재 조합, 필요한 물성을 확인합니다.</span></div>
+<div style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 30px; color: #62B33D">02</span><b style="font-size: 19px">시생산 샘플</b><span style="font-size: 15px; line-height: 1.65; color: #555555">조건에 맞춰 배합하고 시생산 샘플과 자체 시험 데이터를 드립니다.</span></div>
+<div style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 30px; color: #62B33D">03</span><b style="font-size: 19px">평가 · 양산</b><span style="font-size: 15px; line-height: 1.65; color: #555555">고객사 평가와 승인을 거쳐 양산 조건을 확정합니다.</span></div>
+</div>
+<div style="display: flex; justify-content: center"><a href="Contact.dc.html" style="display: inline-block; background: #62B33D; color: #111111; text-decoration: none; padding: 15px 32px; border-radius: 30px; font-weight: 700; font-size: 16px">샘플 요청하기</a></div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7600}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const m1 = !!s.m1, m2 = !!s.m2;
+return { m1, m2, c1: m1 ? '⌃' : '⌄', c2: m2 ? '⌃' : '⌄', t1: () => this.setState({ m1: !m1, m2: false }), t2: () => this.setState({ m2: !m2, m1: false }) };
+}
+}
+</script>
+</body>
+</html>

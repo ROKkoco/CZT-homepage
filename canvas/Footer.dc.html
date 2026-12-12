@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>공통 푸터</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<footer style="background: #1A1E1A; color: #B7BDB4; font-family: {{font}}">
+<div style="max-width: 1440px; margin: 0 auto; padding: 44px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.7">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 700"><a href="Privacy.dc.html" style="color: #FFFFFF; text-decoration: none">{{privacy}}</a><a href="NoEmail.dc.html" style="color: #FFFFFF; text-decoration: none">{{noemail}}</a><a href="{{contactHref}}" style="color: #FFFFFF; text-decoration: none">{{contact}}</a><a href="https://gwp.ktbizoffice.com/EKPHome/Login?compid=czerotech" target="_blank" rel="noopener" style="color: #FFFFFF; text-decoration: none">{{gw}}</a></div>
+<div style="display: flex; flex-direction: column">
+<span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600">ADDRESS.</span> {{address}}</span>
+<span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600">TEL.</span> {{tel}} <span aria-hidden="true" style="color: #5F665C">|</span> <span style="font-family: 'Montserrat', sans-serif; font-weight: 600">E-MAIL.</span> kbhko@czerotech.com <span aria-hidden="true" style="color: #5F665C">|</span> {{bizno}}</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 14px">
+<span style="display: flex; align-items: center; gap: 10px">
+<img src="/_blob/3378ad5d730e58a89037b20369419595" alt="" style="width: 38px; height: 38px; object-fit: contain; flex: none">
+<span style="display: flex; flex-direction: column; line-height: 1.15; color: #FFFFFF"><span style="font-weight: 700; font-size: 18px">{{brand}}</span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 10px; letter-spacing: 1.6px; color: #62B33D">CARBON ZERO TECHNOLOGY</span></span>
+</span>
+<span style="font-family: 'Montserrat', sans-serif; font-size: 12px; color: #90988C">COPYRIGHT ⓒ 2026 C-ZERO-T Co., Ltd. ALL RIGHTS RESERVED.</span>
+</div>
+</div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"lang":{"editor":"enum","options":["ko","en","zh","ja"],"default":"ko"},"$preview":{"width":1440,"height":200}}'>
+class Component extends DCLogic {
+renderVals() {
+const lang = this.props.lang ?? 'ko';
+return {
+ko: { gw: '그룹웨어', font: "'Noto Sans KR', sans-serif", brand: '씨제로티', privacy: '개인정보처리방침', noemail: '이메일무단수집거부', contact: '고객문의', contactHref: 'Contact.dc.html', address: '충청남도 천안시 서북구 백석공단5길 6, 3층 F314호 (백석동, 백석스타비즈지식산업센터)', tel: '010-5348-2925', bizno: '사업자등록번호 811-88-03235' },
+en: { gw: 'Groupware', font: "'Noto Sans', sans-serif", brand: 'C-ZERO-T', privacy: 'Privacy Policy', noemail: 'No Unauthorized Email Collection', contact: 'Contact Us', contactHref: '#contact', address: '3F F314, 6 Baekseokgongdan 5-gil, Seobuk-gu, Cheonan-si, Chungcheongnam-do, Republic of Korea', tel: '+82-10-5348-2925', bizno: 'Business Reg. No. 811-88-03235' },
+zh: { gw: '协同办公', font: "'Noto Sans SC', sans-serif", brand: 'C-ZERO-T', privacy: '隐私政策', noemail: '拒绝擅自收集邮箱', contact: '联系我们', contactHref: '#contact', address: '韩国忠清南道天安市西北区白石工团5街6号 3楼 F314室', tel: '+82-10-5348-2925', bizno: '营业执照号 811-88-03235' },
+ja: { gw: 'グループウェア', font: "'Noto Sans JP', sans-serif", brand: 'C-ZERO-T', privacy: '個人情報保護方針', noemail: 'メールアドレス無断収集の拒否', contact: 'お問い合わせ', contactHref: '#contact', address: '韓国 忠清南道 天安市 西北区 白石工団5ギル6 3階 F314号', tel: '+82-10-5348-2925', bizno: '事業者登録番号 811-88-03235' }
+}[lang];
+}
+}
+</script>
+</body>
+</html>

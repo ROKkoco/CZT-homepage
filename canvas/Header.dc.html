@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>공통 헤더</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E1E1E1; font-family: {{font}}; color: #222222">
+<div style="background: #F6F7F6; border-bottom: 1px solid #ECECEC">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 40px; height: 34px; display: flex; align-items: center; justify-content: flex-end; gap: 10px; font-family: 'Montserrat', 'Noto Sans SC', 'Noto Sans JP', sans-serif; font-weight: 500; font-size: 12px">
+<a href="https://gwp.ktbizoffice.com/EKPHome/Login?compid=czerotech" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 5px; text-decoration: none; color: #222222; font-family: {{font}}; font-weight: 700"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 13px; height: 13px" fill="none" stroke="#3A7522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>{{gw}}</a><span aria-hidden="true" style="width: 1px; height: 12px; background: #CCCCCC; margin: 0 8px"></span><a href="Main.dc.html" style="text-decoration: none; color: {{ko}}">KOR</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_EN.dc.html" style="text-decoration: none; color: {{en}}">ENG</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_CN.dc.html" style="text-decoration: none; color: {{zh}}">中文</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_JP.dc.html" style="text-decoration: none; color: {{ja}}">日本語</a>
+</div>
+</div>
+<div style="max-width: 1440px; margin: 0 auto; padding-left: 40px; min-height: 82px; display: flex; align-items: stretch; justify-content: space-between; gap: 0 28px">
+<a href="{{home}}" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #222222; padding: 14px 0; flex: none">
+<img src="/_blob/7ef08d863ff62e668b52e09c5d156b01" alt="" style="width: 46px; height: 46px; object-fit: contain; flex: none">
+<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-weight: 700; font-size: 21px; letter-spacing: -0.5px">{{brand}}</span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 10px; letter-spacing: 1.8px; color: #3A7522">CARBON ZERO TECHNOLOGY</span></span>
+</a>
+<nav aria-label="주요 메뉴" style="flex: 1; display: flex; flex-wrap: wrap; align-items: stretch; justify-content: flex-end; gap: 0 32px; font-size: 16px; font-weight: 500">
+<sc-for list="{{items}}" as="item" hint-placeholder-count="6">
+<a href="{{item.href}}" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: {{item.color}}; box-shadow: inset 0 -3px 0 {{item.bar}}">{{item.label}}</a>
+</sc-for>
+</nav>
+<button type="button" aria-label="{{menuLabel}}" aria-expanded="{{ open }}" onClick="{{ toggle }}" style="width: 88px; flex: none; border: none; border-left: 1px solid #E1E1E1; background: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; cursor: pointer">
+<sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="width: 30px; height: 30px" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round"><path d="M5 5L19 19M19 5L5 19"></path></svg>
+</sc-if>
+<sc-if value="{{ closed }}" hint-placeholder-val="{{ true }}">
+<span style="width: 28px; height: 2px; background: #111111"></span><span style="width: 28px; height: 2px; background: #111111"></span><span style="width: 28px; height: 2px; background: #111111"></span>
+</sc-if>
+</button>
+</div>
+<sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
+<div style="border-top: 1px solid #E1E1E1; background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 36px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<sc-for list="{{menu}}" as="m" hint-placeholder-count="6">
+<a href="{{m.href}}" style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 20px 22px; text-decoration: none; color: #222222; display: flex; flex-direction: column; gap: 6px">
+<b style="font-size: 17px">{{m.label}}</b>
+<span style="font-size: 13px; line-height: 1.6; color: #666666">{{m.desc}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":"enum","options":["home","company","products","production","tech","esg","contact"],"default":"home"},"lang":{"editor":"enum","options":["ko","en","zh","ja"],"default":"ko"},"$preview":{"width":1440,"height":117}}'>
+class Component extends DCLogic {
+renderVals() {
+const a = this.props.active ?? 'home';
+const lang = this.props.lang ?? 'ko';
+const L = {
+ko: { brand: '씨제로티', home: 'Main.dc.html', font: "'Noto Sans KR', sans-serif", items: [['company','회사소개','Company.dc.html'],['products','제품소개','Products.dc.html'],['production','생산 · 품질','Production.dc.html'],['tech','기술 · R&D','Technology.dc.html'],['esg','지속가능경영','Sustainability.dc.html'],['contact','고객문의','Contact.dc.html']] },
+en: { brand: 'C-ZERO-T', home: 'Main_EN.dc.html', font: "'Noto Sans', sans-serif", items: [['company','Company','#about'],['tech','Technology','#tech'],['products','Products','#products'],['esg','Sustainability','#esg'],['contact','Contact','#contact']] },
+zh: { brand: 'C-ZERO-T', home: 'Main_CN.dc.html', font: "'Noto Sans SC', sans-serif", items: [['company','公司介绍','#about'],['tech','核心技术','#tech'],['products','产品介绍','#products'],['esg','可持续发展','#esg'],['contact','联系我们','#contact']] },
+ja: { brand: 'C-ZERO-T', home: 'Main_JP.dc.html', font: "'Noto Sans JP', sans-serif", items: [['company','会社概要','#about'],['tech','技術・R&D','#tech'],['products','製品紹介','#products'],['esg','サステナビリティ','#esg'],['contact','お問い合わせ','#contact']] }
+}[lang];
+const items = L.items.map(([k, label, href]) => ({ label, href, color: a === k ? '#3A7522' : '#222222', bar: a === k ? '#62B33D' : 'transparent' }));
+const on = '#3A7522', off = '#666666';
+const D = {
+ko: [['회사소개','Company.dc.html','인사말 · 비전 · 회사 개요 · 연혁 · 조직도'],['제품소개','Products.dc.html','주력 제품 3종 · 전체 제품 · 품목 현황'],['생산 · 품질','Production.dc.html','자체 합성 · 협력 생산 · 품질 관리'],['기술 · R&D','Technology.dc.html','탄소저감 · 마이카 · 체온감응 점착 기술'],['지속가능경영','Sustainability.dc.html','저탄소 경영방침 · 감축 성과 · 로드맵'],['고객문의','Contact.dc.html','샘플 · 구매 · 투자 문의'],['별첨 자료','Certification.dc.html','특허 · 시험 · 인증 · 정부과제 · 주요 장비'],['개인정보처리방침','Privacy.dc.html','개인정보 수집 · 이용 안내']],
+en: [['Company','#about','Overview of C-ZERO-T'],['Technology','#tech','Three core technologies'],['Sustainability','#esg','Carbon reduction verified by KTL'],['Products','#products','Low-carbon, EV battery, mobile, sports'],['Contact','#contact','Samples, purchase, investment'],['한국어','Main.dc.html','Korean site']],
+zh: [['公司介绍','#about','公司概况'],['核心技术','#tech','三大核心技术'],['可持续发展','#esg','KTL 核算的减碳成果'],['产品介绍','#products','低碳 · 电池 · 移动 · 运动'],['联系我们','#contact','样品 · 采购 · 投资'],['한국어','Main.dc.html','韩文网站']],
+ja: [['会社概要','#about','会社の概要'],['技術・R&D','#tech','3つのコア技術'],['サステナビリティ','#esg','KTLが算定した削減成果'],['製品紹介','#products','低炭素・電池・モバイル・スポーツ'],['お問い合わせ','#contact','サンプル・購入・投資'],['한국어','Main.dc.html','韓国語サイト']]
+}[lang];
+const menu = D.map(([label, href, desc]) => ({ label, href, desc }));
+const open = !!(this.state && this.state.open);
+const toggle = () => this.setState({ open: !open });
+const menuLabel = { ko: open ? '전체 메뉴 닫기' : '전체 메뉴 열기', en: open ? 'Close menu' : 'Open menu', zh: open ? '关闭菜单' : '打开菜单', ja: open ? 'メニューを閉じる' : 'メニューを開く' }[lang];
+const gw = { ko: '그룹웨어', en: 'Groupware', zh: '协同办公', ja: 'グループウェア' }[lang];
+return { gw, menu, open, closed: !open, toggle, menuLabel, items, brand: L.brand, home: L.home, font: L.font, ko: lang === 'ko' ? on : off, en: lang === 'en' ? on : off, zh: lang === 'zh' ? on : off, ja: lang === 'ja' ? on : off };
+}
+}
+</script>
+</body>
+</html>

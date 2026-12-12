@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>씨제로티 회사소개</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#3A7522}
+input,textarea,select{font:inherit}
+.t{border-collapse:separate;border-spacing:0;width:100%;font-size:15px}
+.t th,.t td{border-bottom:1px solid #E1E1E1;padding:15px 16px;text-align:left;vertical-align:top}
+.t thead th{border-bottom:2px solid #111111;font-weight:700;background:#FFFFFF}
+.t tbody th{font-weight:500}
+.t tfoot th,.t tfoot td{border-top:2px solid #111111;border-bottom:none;font-weight:700}
+
+</style>
+</helmet>
+<div style="font-family: 'Noto Sans KR', sans-serif; color: #222222; background: #FFFFFF; min-width: 0">
+
+<dc-import name="Header" active="company" hint-size="100%,117px"></dc-import>
+
+<nav aria-label="회사소개 바로가기" style="background: #FFFFFF; border-bottom: 1px solid #E1E1E1">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 44px; font-size: 16px; font-weight: 500">
+<a href="#greeting" style="color: #3A7522; text-decoration: none; padding: 22px 0; box-shadow: inset 0 -3px 0 #62B33D">인사말</a>
+<a href="#vision" style="color: #777777; text-decoration: none; padding: 22px 0">비전</a>
+<a href="#overview" style="color: #777777; text-decoration: none; padding: 22px 0">회사 개요</a>
+<a href="#history" style="color: #777777; text-decoration: none; padding: 22px 0">연혁</a>
+<a href="#org" style="color: #777777; text-decoration: none; padding: 22px 0">조직도</a>
+<a href="#location" style="color: #777777; text-decoration: none; padding: 22px 0">오시는 길</a>
+<a href="Certification.dc.html" style="color: #777777; text-decoration: none; padding: 22px 0">별첨 자료</a>
+</div>
+</nav>
+
+<section style="position: relative; background: #2B5F1B; overflow: hidden; color: #FFFFFF">
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; right: -120px; top: 50%; transform: translateY(-50%); width: 620px; height: 620px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle><circle cx="200" cy="200" r="188" fill="none" stroke="#447F30" stroke-width="0.8" stroke-dasharray="2 6"></circle><path d="M300 102 A140 140 0 0 1 338 210" fill="none" stroke="#62B33D" stroke-width="4" stroke-linecap="round"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; left: -160px; top: -160px; width: 440px; height: 440px"><circle cx="200" cy="200" r="140" fill="none" stroke="#346E22" stroke-width="10"></circle></svg>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 84px 32px 72px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<h1 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 56px; letter-spacing: 1px">COMPANY</h1>
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 1.5px; color: #DCEFD0">YOUR RELIABLE PARTNER FOR INNOVATION</p>
+</div>
+<div style="position: relative; background: rgba(0, 0, 0, 0.28); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div style="border-right: 1px solid rgba(255,255,255,0.18)"><button type="button" onClick="{{ t1 }}" aria-expanded="{{ m1 }}" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">회사소개<span aria-hidden="true">{{c1}}</span></button></div>
+<div><button type="button" onClick="{{ t2 }}" aria-expanded="{{ m2 }}" style="width: 100%; background: transparent; border: none; color: #FFFFFF; font: inherit; font-size: 15px; text-align: left; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; cursor: pointer">인사말<span aria-hidden="true">{{c2}}</span></button></div>
+</div>
+<sc-if value="{{ m1 }}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(0, 0, 0, 0.45)">
+<nav aria-label="전체 메뉴" style="padding: 8px 0; border-right: 1px solid rgba(255,255,255,0.18)"><a href="Company.dc.html" style="color: #62B33D; font-weight: 700; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">회사소개</a><a href="Products.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">제품소개</a><a href="Production.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">생산 · 품질</a><a href="Technology.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">기술 · R&amp;D</a><a href="Sustainability.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">지속가능경영</a><a href="Contact.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">고객문의</a></nav>
+<div></div>
+</div>
+</sc-if>
+<sc-if value="{{ m2 }}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(0, 0, 0, 0.45)">
+<div style="border-right: 1px solid rgba(255,255,255,0.18)"></div>
+<nav aria-label="이 페이지 메뉴" style="padding: 8px 0"><a href="#greeting" style="color: #62B33D; font-weight: 700; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">인사말</a><a href="#vision" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">비전</a><a href="#overview" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">회사 개요</a><a href="#history" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">연혁</a><a href="#org" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">조직도</a><a href="#location" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">오시는 길</a><a href="Certification.dc.html" style="color: #FFFFFF; font-weight: 400; text-decoration: none; padding: 12px 28px; font-size: 15px; display: block">별첨 자료</a></nav>
+</div>
+</sc-if>
+</section>
+
+<section style="background: #FFFFFF">
+<div style="max-width: 1100px; margin: 0 auto; padding: 96px 32px 64px; display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center">
+<h2 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 300; font-size: 40px">About C-ZERO</h2>
+<p style="margin: 0; font-weight: 700; font-size: 28px; line-height: 1.6; letter-spacing: -0.5px">씨제로티는 원천소재인 고분자부터 직접 합성해<br>기능성 테이프와 필름을 만드는 부품소재기업입니다.</p>
+<span aria-hidden="true" style="width: 40px; height: 2px; background: #62B33D"></span>
+</div>
+</section>
+
+<section id="greeting" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">CEO GREETINGS</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">고객의 NEEDS에<br>먼저 답하는 소재 파트너</h2>
+
+</div>
+<img src="/_blob/0445c2bc3da3d1ccf2e92c826b2499c7" alt="씨제로티가 입주한 백석스타비즈지식산업센터 전경" style="display: block; width: 100%; height: 260px; object-fit: cover">
+</div>
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px; font-size: 17px; line-height: 1.85; color: #555555">
+<p style="margin: 0">당사는 친환경 · 탄소저감 점착기술을 기반으로 설립되었으며, 다양한 첨단 원천 소재기술과 표면코팅을 할 수 있는 제조기술을 보유하고 있습니다.</p>
+<p style="margin: 0">경영의 중심에 고객을 두고, 철저한 품질관리 시스템으로 고객만족을 기업 최우선의 가치로 추구하고 있습니다.</p>
+<p style="margin: 0">㈜씨제로티는 지치지 않는 열정과 우수한 기술력으로 고객의 NEEDS에 선제적으로 대응하는 최고의 서비스를 제공할 것을 약속드립니다.</p>
+<p style="margin: 0">항상 ㈜씨제로티를 아끼고 격려해 주시는 모든 분들께 감사의 마음을 전합니다.</p>
+<p style="margin: 12px 0 0; font-weight: 700; font-size: 18px; color: #222222">㈜씨제로티 대표이사</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="vision" style="background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">VISION</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">고객 가치를 최우선하며<br>끊임없이 성장하는 기업</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">고객만족과 기술력을 바탕으로 환경 · 제조 · 문화 전반에 걸친 창의적인 혁신을 통해 글로벌 수준의 역량을 확보하고 새로운 미래와 가치를 창출하고자 합니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 1px; color: #666666">CORE VALUES</p>
+<div style="display: flex; gap: 0"><div style="width: 150px; height: 150px; border-radius: 50%; background: #111111; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; font-size: 18px; line-height: 1.4; flex: none">고객<br>만족</div><div style="margin-left: -18px"><div style="width: 150px; height: 150px; border-radius: 50%; background: #62B33D; color: #111111; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; font-size: 18px; line-height: 1.4; flex: none">혁신 통한<br>지속성장</div></div></div>
+</div>
+<div style="flex: 1 1 700px; min-width: 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end">
+<div style="background: #FFFFFF; color: #222222; padding: 26px 24px; min-height: 170px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 1px">STEP 1</span>
+<h3 style="margin: 0; font-size: 21px">원가혁신 · 高품질 추구</h3>
+<ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.7; color: #555555"><li>성장기반 확충</li><li>사업역량 강화</li></ul>
+</div>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end">
+<div style="background: #111111; color: #FFFFFF; padding: 26px 24px; min-height: 220px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 1px">STEP 2</span>
+<h3 style="margin: 0; font-size: 21px">신사업 안정화</h3>
+<ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.7; color: #C9D0C6"><li>지속성장 체제 구축</li><li>신성장 사업 확대</li></ul>
+</div>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end">
+<div style="background: #62B33D; color: #111111; padding: 26px 24px; min-height: 270px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 1px">STEP 3</span>
+<h3 style="margin: 0; font-size: 21px">글로벌 마켓 리더</h3>
+<ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.7; color: #1D3A12"><li>시장주도 사업 달성</li><li>친환경 · 탄소저감 소재 글로벌 진출</li></ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="overview" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">COMPANY OVERVIEW</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">회사 개요</h2>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<dl style="flex: 1 1 560px; min-width: 0; margin: 0; display: grid; grid-template-columns: 150px 1fr; border-top: 2px solid #111111; font-size: 16px">
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">회사명</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">㈜씨제로티 (C-ZERO-T)</dd>
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">설립</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">2025년 6월 창업 · 2025년 9월 19일 법인 전환</dd>
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">임직원</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">7명 (2026.09 기준) · 연구개발전담부서 운영</dd>
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">자본금</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">1억 원 (2026.07 증자)</dd>
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">주요 사업</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">탄소저감 점착소재, 마이카 테이프, 기능성 테이프 · 필름, 스마트 스포츠테이프</dd>
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">생산 방식</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">고분자 합성 · 배합 설계 · 품질 검사는 자체, 코팅 · 가공은 협력 라인 생산</dd>
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">사업자등록번호</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">811-88-03235</dd>
+<dt style="font-weight: 700; padding: 18px 0; border-bottom: 1px solid #E1E1E1">소재지</dt><dd style="margin: 0; padding: 18px 0; border-bottom: 1px solid #E1E1E1; color: #333333; line-height: 1.6">충청남도 천안시 서북구 백석공단5길 6, 3층 F314호 (백석스타비즈지식산업센터)</dd>
+</dl>
+<div style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start">
+<div style="background: #F6F7F6; padding: 26px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0"><b style="font-family: 'Montserrat', sans-serif; font-size: 38px; color: #3A7522">7</b><span style="font-weight: 700; font-size: 17px; margin-left: 4px">명</span></p><span style="font-size: 14px; color: #666666">임직원</span></div>
+<div style="background: #F6F7F6; padding: 26px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0"><b style="font-family: 'Montserrat', sans-serif; font-size: 38px; color: #3A7522">1</b><span style="font-weight: 700; font-size: 17px; margin-left: 4px">억 원</span></p><span style="font-size: 14px; color: #666666">자본금 (증자 전 1,000만 원)</span></div>
+<div style="background: #F6F7F6; padding: 26px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0"><b style="font-family: 'Montserrat', sans-serif; font-size: 38px; color: #3A7522">6</b><span style="font-weight: 700; font-size: 17px; margin-left: 4px">건</span></p><span style="font-size: 14px; color: #666666">특허 등록 2 · 출원 4</span></div>
+<div style="background: #F6F7F6; padding: 26px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0"><b style="font-family: 'Montserrat', sans-serif; font-size: 38px; color: #3A7522">6</b><span style="font-weight: 700; font-size: 17px; margin-left: 4px">종</span></p><span style="font-size: 14px; color: #666666">승인 · 양산 준비 품목</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="history" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px 112px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">HISTORY</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">회사 · 연구소 설립에서<br>자동차 · 배터리 소재 공급까지</h2>
+
+</div><div style="display: flex; flex-wrap: wrap; gap: 24px 48px">
+<div style="width: 200px; flex: none"><p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 44px; color: #111111">2026</p></div>
+<div style="flex: 1 1 600px; min-width: 0; border-top: 2px solid #111111"><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">11</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>고점착 마이카 테이프 공인시험 — 점착력 1,189 g/inch</li><li>마이카 테이프용 점착제 조성물 특허 출원</li><li>KTL 제품 탄소배출량 시험성적서 발급 (23.7% 감소)</li><li>제품화 올인원팩 과제 최종 평가 — 스포츠테이프 2차 시제품</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">10</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>중국 수요처에 마이카 테이프 평가 샘플 수출</li><li>체온 감응형 점착제 조성물 특허 출원</li><li>국내 수요처에 마이카 테이프 시제품 12롤 공급</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">09</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>e-PBV 배터리팩용 고점착 마이카 테이프 과제 착수 (광주)</li><li>충남 지역에너지 문제해결 프로젝트 착수</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">08</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>재활용 용제를 포함하는 탄소 저감 테이프 제조방법 특허 출원</li><li>스마트 스포츠테이프 1차 시제품 (Pilot 100kg 합성)</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">07</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>자본금 1억 원 증자</li><li>창업성장기술개발사업 (디딤돌) 선정 — 마이카 난연 테이프</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">06</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>창업진흥원 제품화 올인원팩 선정 — 스마트 스포츠테이프</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">03</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>마이카 테이프용 점착제 조성물 특허 출원</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">02</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>연구개발전담부서 설립</li><li>본점 이전 (천안 백석스타비즈지식산업센터)</li></ul></div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 48px">
+<div style="width: 200px; flex: none"><p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 44px; color: #111111">2025</p></div>
+<div style="flex: 1 1 600px; min-width: 0; border-top: 2px solid #111111"><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">09</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>주식회사 씨제로티 법인 전환</li></ul></div><div style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #E1E1E1"><span style="width: 44px; flex: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 17px; color: #3A7522">06</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.6; color: #333333"><li>씨제로티 설립</li></ul></div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 8px">
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; font-size: 14px; color: #3A7522">설립기</span><b style="font-size: 18px">회사 및 연구소 설립</b><ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #555555"><li>씨제로티 설립 · 법인 전환</li><li>연구개발전담부서 설립</li></ul></div>
+<div style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; font-size: 14px; color: #3A7522">성장기</span><b style="font-size: 18px">자동차 · 배터리용 소재부품 납품</b><ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #555555"><li>마이카 테이프 국내 완성차 초도 공급</li><li>하네스 · 전장용 마이카 테이프</li><li>열폭주 단열소재 · 복합시트</li><li>릴포장 커버테이프 (반도체)</li><li>배터리용 난연 테이프</li></ul></div>
+<div style="background: #62B33D; border: 1px solid transparent; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; font-size: 14px; color: #111111">도약기</span><b style="font-size: 18px">친환경 · 탄소저감 소재 글로벌 진출</b><ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #1D3A12"><li>글로벌 시장 마이카 테이프 진출</li><li>친환경 기능성 테이프 글로벌 진출</li><li>리사이클 테이프 · GR 마크</li></ul></div>
+</div>
+</div>
+</section>
+
+<section id="org" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">ORGANIZATION</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">최고를 생산하는 든든한 동반자</h2>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.75; color: #555555; max-width: 760px">임직원 7명 (2026.09 기준)</p>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 0">
+<div style="position: relative; display: flex; justify-content: center; width: 100%">
+<div style="background: #111111; color: #FFFFFF; padding: 18px 48px; font-weight: 700; font-size: 19px">대표이사</div>
+<div style="position: absolute; left: calc(50% + 150px); top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 0"><span aria-hidden="true" style="width: 60px; height: 1px; background: #999999; margin-left: -60px"></span><div style="border: 1px solid #999999; background: #FFFFFF; padding: 10px 28px; font-weight: 700">감사</div></div>
+</div>
+<span aria-hidden="true" style="width: 1px; height: 28px; background: #999999"></span>
+<div style="border: 1px solid #111111; background: #FFFFFF; padding: 14px 40px; font-weight: 700; font-size: 17px">경영 총괄 본부</div>
+<span aria-hidden="true" style="width: 1px; height: 28px; background: #999999"></span>
+<div style="width: 100%; max-width: 1000px; border-top: 1px solid #999999"></div>
+<div style="width: 100%; max-width: 1060px; display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0">
+<span aria-hidden="true" style="align-self: center; width: 1px; height: 28px; background: #999999"></span>
+<div style="background: #111111; color: #FFFFFF; text-align: center; padding: 16px 12px; font-weight: 700; font-size: 17px">경영팀</div>
+<ul style="margin: 0; padding: 18px 18px 18px 34px; background: #F6F7F6; font-size: 15px; line-height: 1.8; color: #555555"><li>경영 기획</li><li>재무 · 인사</li></ul>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0">
+<span aria-hidden="true" style="align-self: center; width: 1px; height: 28px; background: #999999"></span>
+<div style="background: #111111; color: #FFFFFF; text-align: center; padding: 16px 12px; font-weight: 700; font-size: 17px">영업팀</div>
+<ul style="margin: 0; padding: 18px 18px 18px 34px; background: #F6F7F6; font-size: 15px; line-height: 1.8; color: #555555"><li>국내외 영업</li><li>고객 대응</li></ul>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0">
+<span aria-hidden="true" style="align-self: center; width: 1px; height: 28px; background: #999999"></span>
+<div style="background: #2B5F1B; color: #FFFFFF; text-align: center; padding: 16px 12px; font-weight: 700; font-size: 17px">기술연구팀<span style="display: block; margin-top: 6px; font-size: 12px; font-weight: 700; color: #111111; background: #62B33D; padding: 3px 8px">연구개발전담부서</span></div>
+<ul style="margin: 0; padding: 18px 18px 18px 34px; background: #F6F7F6; font-size: 15px; line-height: 1.8; color: #555555"><li>고분자 설계 · 배합</li><li>시험 평가 · 기술 지원</li></ul>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0">
+<span aria-hidden="true" style="align-self: center; width: 1px; height: 28px; background: #999999"></span>
+<div style="background: #111111; color: #FFFFFF; text-align: center; padding: 16px 12px; font-weight: 700; font-size: 17px">품질팀</div>
+<ul style="margin: 0; padding: 18px 18px 18px 34px; background: #F6F7F6; font-size: 15px; line-height: 1.8; color: #555555"><li>품질 관리</li><li>공정 · 출하 검사</li></ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="location" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.5px; color: #3A7522">LOCATION</p>
+<h2 style="margin: 0; font-weight: 700; font-size: 34px; line-height: 1.4; color: #222222">오시는 길</h2>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 520px; min-width: 0; background: #2B5F1B; color: #FFFFFF; padding: 40px; display: flex; flex-direction: column; gap: 18px">
+<img src="/_blob/3378ad5d730e58a89037b20369419595" alt="" style="width: 56px; height: 56px; object-fit: contain">
+<p style="margin: 0; font-weight: 700; font-size: 22px; line-height: 1.5">충청남도 천안시 서북구 백석공단5길 6,<br>3층 F314호 (백석동, 백석스타비즈지식산업센터)</p>
+<dl style="margin: 0; display: grid; grid-template-columns: 80px 1fr; gap: 8px 14px; font-size: 15px; color: #E3F2DA">
+<dt style="font-family: 'Montserrat', sans-serif; font-weight: 600; color: #62B33D">TEL</dt><dd style="margin: 0">010-5348-2925</dd>
+<dt style="font-family: 'Montserrat', sans-serif; font-weight: 600; color: #62B33D">E-MAIL</dt><dd style="margin: 0">kbhko@czerotech.com</dd>
+</dl>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
+<a href="https://map.naver.com/p/search/%EB%B0%B1%EC%84%9D%EC%8A%A4%ED%83%80%EB%B9%84%EC%A6%88%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0" style="background: #62B33D; color: #111111; text-decoration: none; padding: 12px 22px; border-radius: 24px; font-weight: 700; font-size: 15px">네이버 지도</a>
+<a href="https://map.kakao.com/?q=%EB%B0%B1%EC%84%9D%EC%8A%A4%ED%83%80%EB%B9%84%EC%A6%88%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0" style="border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 11px 22px; border-radius: 24px; font-weight: 700; font-size: 15px">카카오맵</a>
+</div>
+</div>
+<img src="/_blob/0445c2bc3da3d1ccf2e92c826b2499c7" alt="백석스타비즈지식산업센터 건물" style="flex: 1 1 420px; min-width: 0; height: 340px; object-fit: cover; display: block">
+</div>
+</div>
+</section>
+
+<section style="background: #2B5F1B; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 760px">
+<h2 style="margin: 0; font-weight: 700; font-size: 30px; line-height: 1.4">제품 샘플이나 회사소개서가 필요하신가요?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #E3F2DA">용도와 필요한 물성을 알려주시면 담당자가 연락드립니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="Contact.dc.html" style="display: inline-block; background: #62B33D; color: #111111; text-decoration: none; padding: 15px 32px; border-radius: 30px; font-weight: 700; font-size: 16px">문의하기</a><a href="Products.dc.html" style="display: inline-block; border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 14px 32px; border-radius: 30px; font-weight: 700; font-size: 16px">제품 보기</a></div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8600}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const m1 = !!s.m1, m2 = !!s.m2;
+return { m1, m2, c1: m1 ? '⌃' : '⌄', c2: m2 ? '⌃' : '⌄', t1: () => this.setState({ m1: !m1, m2: false }), t2: () => this.setState({ m2: !m2, m1: false }) };
+}
+}
+</script>
+</body>
+</html>
