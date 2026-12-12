@@ -10,7 +10,7 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#FFFFFF}
+html{scroll-behavior:smooth}[hidden]{display:none !important}body{margin:0;background:#FFFFFF}
 a{color:#3A7522}
 input,textarea,select{font:inherit}
 </style>
@@ -23,7 +23,7 @@ input,textarea,select{font:inherit}
 <a href="https://gwp.ktbizoffice.com/EKPHome/Login?compid=czerotech" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 5px; text-decoration: none; color: #222222; font-family: 'Noto Sans', sans-serif; font-weight: 700"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 13px; height: 13px" fill="none" stroke="#3A7522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>Groupware</a><span aria-hidden="true" style="width: 1px; height: 12px; background: #CCCCCC; margin: 0 8px"></span><a href="index.html" style="text-decoration: none; color: #666666">KOR</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_EN.html" style="text-decoration: none; color: #3A7522">ENG</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_CN.html" style="text-decoration: none; color: #666666">中文</a><span aria-hidden="true" style="color: #CCCCCC">|</span><a href="Main_JP.html" style="text-decoration: none; color: #666666">日本語</a>
 </div>
 </div>
-<div style="max-width: 1440px; margin: 0 auto; padding: 0 40px; min-height: 82px; display: flex; align-items: stretch; justify-content: space-between; gap: 0 28px">
+<div style="max-width: 1440px; margin: 0 auto; padding-left: 40px; min-height: 82px; display: flex; align-items: stretch; justify-content: space-between; gap: 0 28px">
 <a href="Main_EN.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #222222; padding: 14px 0; flex: none">
 <img src="assets/logo_color.png" alt="" style="width: 46px; height: 46px; object-fit: contain; flex: none">
 <span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-weight: 700; font-size: 21px; letter-spacing: -0.5px">C-ZERO-T</span><span style="font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 10px; letter-spacing: 1.8px; color: #3A7522">CARBON ZERO TECHNOLOGY</span></span>
@@ -41,7 +41,48 @@ input,textarea,select{font:inherit}
 <a href="#contact" style="display: flex; align-items: center; text-decoration: none; padding: 0 2px; white-space: nowrap; color: #222222; box-shadow: inset 0 -3px 0 transparent">Contact</a>
 
 </nav>
+<button type="button" data-menu-btn aria-expanded="false" aria-label="Menu" style="width: 88px; flex: none; border: none; border-left: 1px solid #E1E1E1; background: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; cursor: pointer">
 
+
+<span style="width: 28px; height: 2px; background: #111111"></span><span style="width: 28px; height: 2px; background: #111111"></span><span style="width: 28px; height: 2px; background: #111111"></span>
+
+</button>
+</div>
+
+<div data-menu hidden style="border-top: 1px solid #E1E1E1; background: #F6F7F6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 36px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+
+<a href="#about" style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 20px 22px; text-decoration: none; color: #222222; display: flex; flex-direction: column; gap: 6px">
+<b style="font-size: 17px">Company</b>
+<span style="font-size: 13px; line-height: 1.6; color: #666666">Overview of C-ZERO-T</span>
+</a>
+
+<a href="#tech" style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 20px 22px; text-decoration: none; color: #222222; display: flex; flex-direction: column; gap: 6px">
+<b style="font-size: 17px">Technology</b>
+<span style="font-size: 13px; line-height: 1.6; color: #666666">Three core technologies</span>
+</a>
+
+<a href="#esg" style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 20px 22px; text-decoration: none; color: #222222; display: flex; flex-direction: column; gap: 6px">
+<b style="font-size: 17px">Sustainability</b>
+<span style="font-size: 13px; line-height: 1.6; color: #666666">Carbon reduction verified by KTL</span>
+</a>
+
+<a href="#products" style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 20px 22px; text-decoration: none; color: #222222; display: flex; flex-direction: column; gap: 6px">
+<b style="font-size: 17px">Products</b>
+<span style="font-size: 13px; line-height: 1.6; color: #666666">Low-carbon, EV battery, mobile, sports</span>
+</a>
+
+<a href="#contact" style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 20px 22px; text-decoration: none; color: #222222; display: flex; flex-direction: column; gap: 6px">
+<b style="font-size: 17px">Contact</b>
+<span style="font-size: 13px; line-height: 1.6; color: #666666">Samples, purchase, investment</span>
+</a>
+
+<a href="index.html" style="background: #FFFFFF; border: 1px solid #E1E1E1; padding: 20px 22px; text-decoration: none; color: #222222; display: flex; flex-direction: column; gap: 6px">
+<b style="font-size: 17px">한국어</b>
+<span style="font-size: 13px; line-height: 1.6; color: #666666">Korean site</span>
+</a>
+
+</div>
 </div>
 
 </header>
@@ -243,5 +284,34 @@ input,textarea,select{font:inherit}
 </div>
 
 
+<script>
+(function () {
+  function setDrop(key) {
+    document.querySelectorAll('[data-toggle]').forEach(function (b) {
+      var k = b.getAttribute('data-toggle');
+      var panel = document.querySelector('[data-drop="' + k + '"]');
+      var open = (k === key) && panel && panel.hidden;
+      if (panel) panel.hidden = !open;
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var c = b.querySelector('[data-caret]');
+      if (c) c.textContent = open ? '\u2303' : '\u2304';
+    });
+  }
+  document.querySelectorAll('[data-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () { setDrop(b.getAttribute('data-toggle')); });
+  });
+  document.querySelectorAll('[data-drop] a').forEach(function (a) {
+    a.addEventListener('click', function () { setDrop(null); });
+  });
+  var mb = document.querySelector('[data-menu-btn]');
+  var mp = document.querySelector('[data-menu]');
+  if (mb && mp) {
+    mb.addEventListener('click', function () {
+      mp.hidden = !mp.hidden;
+      mb.setAttribute('aria-expanded', mp.hidden ? 'false' : 'true');
+    });
+  }
+})();
+</script>
 </body>
 </html>
