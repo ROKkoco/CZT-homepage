@@ -6,7 +6,7 @@ from common import I
 
 P = '/home/claude/czt/project/'
 A = '/home/claude/assets/'
-OUT = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/repo/site/'
+OUT = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/repo/docs/'
 os.makedirs(OUT + 'assets', exist_ok=True)
 
 names = {'logo_c': 'logo_color.png', 'logo_w': 'logo_white.png', 'ktl': 'ktl_cover.jpg'}

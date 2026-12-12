@@ -2,13 +2,17 @@
 
 탄소를 줄인 테이프에서, 다시 쓰는 테이프로 — ㈜씨제로티 홈페이지 시안입니다.
 
+## 웹사이트
+
+https://rokkoco.github.io/CZT-homepage/
+
 ## 폴더 구성
 
 | 폴더 | 내용 |
 |---|---|
-| `site/` | 바로 열어볼 수 있는 정적 HTML 버전입니다. `site/index.html`이 메인이고, 이미지는 `site/assets/`에 있습니다. GitHub Pages 등 어떤 웹 호스팅에도 그대로 올릴 수 있습니다. |
+| `docs/` | 바로 열어볼 수 있는 정적 HTML 버전입니다. `docs/index.html`이 메인이고, 이미지는 `docs/assets/`에 있습니다. GitHub Pages가 이 폴더를 웹사이트로 엽니다. |
 | `canvas/` | Claude 디자인 캔버스의 원본 파일(`.dc.html`, `canvas.json`)입니다. 이미지가 `/_blob/…` 주소로 연결되어 있어 캔버스 안에서만 그대로 보입니다. |
-| `scripts/` | 페이지를 만든 생성 스크립트(Python)입니다. `build_site.py`는 `site/`를, `build_pdf.py`는 PDF를 만듭니다. 스크립트 안의 경로는 작업 환경 기준입니다. |
+| `scripts/` | 페이지를 만든 생성 스크립트(Python)입니다. `build_site.py`는 `docs/`를, `build_pdf.py`는 PDF를 만듭니다. 스크립트 안의 경로는 작업 환경 기준입니다. |
 
 ## 페이지
 
